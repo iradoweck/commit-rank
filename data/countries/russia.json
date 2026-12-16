@@ -1,8 +1,8 @@
 {
   "country": "Russia",
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-16",
   "min_followers_required": 66,
-  "total_users": 154237,
+  "total_users": 154205,
   "definition_checksum": "6145f387001ed56a2e93ecdb199bf19ed2a48314b0f80ec8eaf79c08a597b37c",
   "users": [
     {
@@ -10,8 +10,8 @@
       "name": "mig1023",
       "login": "mig1023",
       "avatar_url": "https://avatars.githubusercontent.com/u/45512128?u=c17dc152e7cc87776f7c03b3b3507f3862d7147e\u0026v=4",
-      "contributions": 15551,
-      "commits": 15551,
+      "contributions": 15715,
+      "commits": 15715,
       "prs": 0,
       "company": "-",
       "organizations": []
@@ -21,9 +21,9 @@
       "name": "Vlad Shulcz",
       "login": "vshulcz",
       "avatar_url": "https://avatars.githubusercontent.com/u/99616188?v=4",
-      "contributions": 11879,
-      "commits": 5425,
-      "prs": 3393,
+      "contributions": 12119,
+      "commits": 5435,
+      "prs": 3417,
       "company": "Sber",
       "organizations": []
     },
@@ -32,9 +32,9 @@
       "name": "Andrey Helldar",
       "login": "andrey-helldar",
       "avatar_url": "https://avatars.githubusercontent.com/u/10347617?u=06cbd2243c776040815aa194582e75d9cddfc12b\u0026v=4",
-      "contributions": 10330,
-      "commits": 8095,
-      "prs": 801,
+      "contributions": 10755,
+      "commits": 8379,
+      "prs": 941,
       "company": "@TheDragonCode",
       "organizations": [
         "Laravel-Lang",
@@ -49,8 +49,8 @@
       "name": "Nikolay Murzin",
       "login": "sw1sh",
       "avatar_url": "https://avatars.githubusercontent.com/u/1057888?u=25687dd5107237721f22311935d017b6dbf163d9\u0026v=4",
-      "contributions": 10073,
-      "commits": 10013,
+      "contributions": 10500,
+      "commits": 10440,
       "prs": 14,
       "company": "-",
       "organizations": []
@@ -60,8 +60,8 @@
       "name": "Dvurechensky",
       "login": "Dvurechensky",
       "avatar_url": "https://avatars.githubusercontent.com/u/46356631?u=25fe9aaa7f0bf4c7089ffa6617b3f9e3b9591b08\u0026v=4",
-      "contributions": 8829,
-      "commits": 8805,
+      "contributions": 8898,
+      "commits": 8874,
       "prs": 12,
       "company": "International Center for Informatics and Electronics (ICIE)",
       "organizations": [
@@ -77,8 +77,8 @@
       "name": "Oleg Chirukhin",
       "login": "olegchir",
       "avatar_url": "https://avatars.githubusercontent.com/u/127215?u=f0205e235a033ebaff3847ade6be2e0a9f7bf99a\u0026v=4",
-      "contributions": 7874,
-      "commits": 7868,
+      "contributions": 8192,
+      "commits": 8186,
       "prs": 0,
       "company": "Anarchic AI",
       "organizations": [
@@ -89,15 +89,15 @@
     },
     {
       "rank": 7,
-      "name": "Sergey Kuzyukov",
-      "login": "bestdeejay-design",
-      "avatar_url": "https://avatars.githubusercontent.com/u/243793979?u=c5f345c8e305b68e636ffd0cac06e5b42c930243\u0026v=4",
-      "contributions": 7641,
-      "commits": 6532,
-      "prs": 785,
-      "company": "@axiiom-ru",
+      "name": "Ingvar Vilkman",
+      "login": "zeegin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/729213?u=37be2299ad9d32f5c62e2e183226d1a074a90d4a\u0026v=4",
+      "contributions": 7765,
+      "commits": 3672,
+      "prs": 2219,
+      "company": "@IngvarConsulting",
       "organizations": [
-        "rucorp"
+        "IngvarConsulting"
       ]
     },
     {
@@ -105,9 +105,9 @@
       "name": "Mikhail Shugay",
       "login": "mikessh",
       "avatar_url": "https://avatars.githubusercontent.com/u/6215797?u=a4e723a7b04d823dbc1594a6f1ed647249c351da\u0026v=4",
-      "contributions": 7588,
-      "commits": 6131,
-      "prs": 868,
+      "contributions": 7676,
+      "commits": 6203,
+      "prs": 885,
       "company": "Immunosequencing Algorithms Lab",
       "organizations": [
         "antigenomics",
@@ -117,15 +117,15 @@
     },
     {
       "rank": 9,
-      "name": "Ingvar Vilkman",
-      "login": "zeegin",
-      "avatar_url": "https://avatars.githubusercontent.com/u/729213?u=37be2299ad9d32f5c62e2e183226d1a074a90d4a\u0026v=4",
-      "contributions": 7459,
-      "commits": 3554,
-      "prs": 2113,
-      "company": "@IngvarConsulting",
+      "name": "Sergey Kuzyukov",
+      "login": "bestdeejay-design",
+      "avatar_url": "https://avatars.githubusercontent.com/u/243793979?u=c5f345c8e305b68e636ffd0cac06e5b42c930243\u0026v=4",
+      "contributions": 7653,
+      "commits": 6548,
+      "prs": 781,
+      "company": "@axiiom-ru",
       "organizations": [
-        "IngvarConsulting"
+        "rucorp"
       ]
     },
     {
@@ -133,8 +133,8 @@
       "name": "Sergey Pinus",
       "login": "bropines",
       "avatar_url": "https://avatars.githubusercontent.com/u/57861007?u=c9faee3de2a5b8791956105fd9911f6cbc8f972b\u0026v=4",
-      "contributions": 7008,
-      "commits": 6775,
+      "contributions": 7104,
+      "commits": 6870,
       "prs": 164,
       "company": "Not a Company",
       "organizations": []
@@ -144,9 +144,9 @@
       "name": "StressOzz",
       "login": "StressOzz",
       "avatar_url": "https://avatars.githubusercontent.com/u/131419324?v=4",
-      "contributions": 6736,
-      "commits": 6668,
-      "prs": 5,
+      "contributions": 6522,
+      "commits": 6455,
+      "prs": 4,
       "company": "-",
       "organizations": []
     },
@@ -155,8 +155,8 @@
       "name": "Malik Mukhametzyanov",
       "login": "T8RIN",
       "avatar_url": "https://avatars.githubusercontent.com/u/52178347?u=4e7efb1fe0aee2d6c0daaefb6fb5cb7572ca9b7a\u0026v=4",
-      "contributions": 6307,
-      "commits": 4407,
+      "contributions": 6319,
+      "commits": 4418,
       "prs": 958,
       "company": "@T8RIN-Dev",
       "organizations": [
@@ -170,8 +170,8 @@
       "name": "Wajahat Ali Mir",
       "login": "wajahat-ali-mir-dev",
       "avatar_url": "https://avatars.githubusercontent.com/u/156110102?u=c407c0684339b08ac2d9c5bc14cd4bc8658c1ec6\u0026v=4",
-      "contributions": 5538,
-      "commits": 5509,
+      "contributions": 5555,
+      "commits": 5526,
       "prs": 8,
       "company": "Wajahat Ali Mir Solutions",
       "organizations": []
@@ -181,9 +181,9 @@
       "name": "Konstantin Chukharev",
       "login": "Lipen",
       "avatar_url": "https://avatars.githubusercontent.com/u/1026835?u=4532c653c92f2eb0650e4494f3a71e1eb76f3a41\u0026v=4",
-      "contributions": 5206,
-      "commits": 5190,
-      "prs": 3,
+      "contributions": 5361,
+      "commits": 5346,
+      "prs": 2,
       "company": "ITMO University, @ctlab",
       "organizations": [
         "ctlab",
@@ -195,20 +195,31 @@
       "name": "Vsevolod Strukchinsky",
       "login": "floatdrop",
       "avatar_url": "https://avatars.githubusercontent.com/u/365089?u=e3dff40fc0bf4365f0e18f803b14add19e3e10a7\u0026v=4",
-      "contributions": 4737,
-      "commits": 3531,
-      "prs": 957,
+      "contributions": 5066,
+      "commits": 3885,
+      "prs": 938,
       "company": "Yandex",
       "organizations": []
     },
     {
       "rank": 16,
+      "name": "Anton Patsev",
+      "login": "patsevanton",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10828883?u=565d231d4d35a828b70fbd86e10cb84ca981c1e8\u0026v=4",
+      "contributions": 4897,
+      "commits": 3990,
+      "prs": 640,
+      "company": "-",
+      "organizations": []
+    },
+    {
+      "rank": 17,
       "name": "Sergei Predvoditelev",
       "login": "vjik",
       "avatar_url": "https://avatars.githubusercontent.com/u/525501?v=4",
-      "contributions": 4711,
-      "commits": 2120,
-      "prs": 1537,
+      "contributions": 4296,
+      "commits": 1875,
+      "prs": 1374,
       "company": "@yiisoft",
       "organizations": [
         "yiisoft",
@@ -219,93 +230,26 @@
       ]
     },
     {
-      "rank": 17,
-      "name": "Anton Patsev",
-      "login": "patsevanton",
-      "avatar_url": "https://avatars.githubusercontent.com/u/10828883?u=565d231d4d35a828b70fbd86e10cb84ca981c1e8\u0026v=4",
-      "contributions": 4436,
-      "commits": 3723,
-      "prs": 517,
-      "company": "-",
-      "organizations": []
-    },
-    {
       "rank": 18,
-      "name": "STAM",
-      "login": "stamepicmorg",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1307229?u=cf4d65cad4115682a5def20b176c7fec5398670c\u0026v=4",
-      "contributions": 4331,
-      "commits": 3385,
-      "prs": 932,
-      "company": "Saber Interactive",
-      "organizations": [
-        "EpicMorg",
-        "ZXCmod",
-        "EpicMorgVault",
-        "EpicMorgGames",
-        "EpicMorgArchive"
-      ]
-    },
-    {
-      "rank": 19,
-      "name": "nin-jin",
-      "login": "nin-jin",
-      "avatar_url": "https://avatars.githubusercontent.com/u/442988?v=4",
-      "contributions": 3913,
-      "commits": 3830,
-      "prs": 3,
-      "company": "@hyoo-ru @piterjs",
-      "organizations": [
-        "hyoo-ru"
-      ]
-    },
-    {
-      "rank": 20,
-      "name": "Daniel Podolsky",
-      "login": "onokonem",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1049874?u=57c49139dca7942246ae8dac9fd3011d3fddf5d9\u0026v=4",
-      "contributions": 3750,
-      "commits": 3495,
-      "prs": 224,
-      "company": "Djarvur group",
-      "organizations": [
-        "Djarvur"
-      ]
-    },
-    {
-      "rank": 21,
-      "name": "Иван Карло",
-      "login": "johnnyshut",
-      "avatar_url": "https://avatars.githubusercontent.com/u/42472223?u=6f2d71e763c963b4dcaf3497ef4f26d6ae481001\u0026v=4",
-      "contributions": 3707,
-      "commits": 2841,
-      "prs": 456,
-      "company": "yellow-hammer",
-      "organizations": [
-        "yellow-hammer"
-      ]
-    },
-    {
-      "rank": 22,
       "name": "Pavel Tatarskiy",
       "login": "vintikzzz",
       "avatar_url": "https://avatars.githubusercontent.com/u/150981?u=aa4fcf02fe73410a93c4b8291e5fb8ba1dda43fa\u0026v=4",
-      "contributions": 3572,
-      "commits": 3201,
-      "prs": 366,
+      "contributions": 4087,
+      "commits": 3612,
+      "prs": 470,
       "company": "@webtor-io",
       "organizations": [
         "webtor-io"
       ]
     },
     {
-      "rank": 23,
+      "rank": 19,
       "name": "Andrew Ghostuhin",
       "login": "TorinAsakura",
       "avatar_url": "https://avatars.githubusercontent.com/u/3940885?u=a59ff3b651eba993ae40ab55feb5005b1474f498\u0026v=4",
-      "contributions": 3480,
-      "commits": 2500,
-      "prs": 523,
+      "contributions": 3966,
+      "commits": 2812,
+      "prs": 605,
       "company": "@atls @torin-asakura",
       "organizations": [
         "atls",
@@ -316,24 +260,50 @@
       ]
     },
     {
-      "rank": 24,
+      "rank": 20,
+      "name": "Daniel Podolsky",
+      "login": "onokonem",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1049874?u=57c49139dca7942246ae8dac9fd3011d3fddf5d9\u0026v=4",
+      "contributions": 3790,
+      "commits": 3531,
+      "prs": 227,
+      "company": "Djarvur group",
+      "organizations": [
+        "Djarvur"
+      ]
+    },
+    {
+      "rank": 21,
+      "name": "nin-jin",
+      "login": "nin-jin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/442988?v=4",
+      "contributions": 3757,
+      "commits": 3679,
+      "prs": 3,
+      "company": "@hyoo-ru @piterjs",
+      "organizations": [
+        "hyoo-ru"
+      ]
+    },
+    {
+      "rank": 22,
       "name": "Mikhail",
       "login": "fagci",
       "avatar_url": "https://avatars.githubusercontent.com/u/8795970?u=1daa55de3c37ed9a44455d9c0c8eeb638f761841\u0026v=4",
-      "contributions": 3398,
-      "commits": 1928,
+      "contributions": 3414,
+      "commits": 1944,
       "prs": 1458,
       "company": "-",
       "organizations": []
     },
     {
-      "rank": 25,
+      "rank": 23,
       "name": "WofWca",
       "login": "WofWca",
       "avatar_url": "https://avatars.githubusercontent.com/u/39462442?u=ee2202c31dc0511ade9f7f045f7d0f3e68785675\u0026v=4",
-      "contributions": 3335,
-      "commits": 2230,
-      "prs": 600,
+      "contributions": 3310,
+      "commits": 2212,
+      "prs": 596,
       "company": "@deltachat",
       "organizations": [
         "deltachat",
@@ -343,13 +313,37 @@
       ]
     },
     {
+      "rank": 24,
+      "name": "Denis Stepulenok",
+      "login": "stden",
+      "avatar_url": "https://avatars.githubusercontent.com/u/435009?v=4",
+      "contributions": 3009,
+      "commits": 2820,
+      "prs": 156,
+      "company": "СПбГЭТУ \"ЛЭТИ\"",
+      "organizations": []
+    },
+    {
+      "rank": 25,
+      "name": "Almaz",
+      "login": "monosans",
+      "avatar_url": "https://avatars.githubusercontent.com/u/76561516?v=4",
+      "contributions": 2959,
+      "commits": 2110,
+      "prs": 820,
+      "company": "@djlint",
+      "organizations": [
+        "djlint"
+      ]
+    },
+    {
       "rank": 26,
       "name": "Litvinov Y.",
       "login": "litury",
       "avatar_url": "https://avatars.githubusercontent.com/u/60976781?u=024c0ee36addcad1c4bebc402c3eb4626f3ca8e1\u0026v=4",
-      "contributions": 2937,
-      "commits": 2730,
-      "prs": 132,
+      "contributions": 2956,
+      "commits": 2744,
+      "prs": 137,
       "company": "Home",
       "organizations": []
     },
@@ -358,33 +352,20 @@
       "name": "Michael Bely",
       "login": "michaelbel",
       "avatar_url": "https://avatars.githubusercontent.com/u/16020628?u=030b0beb55082731ea8858857bc07afb289055fb\u0026v=4",
-      "contributions": 2848,
-      "commits": 2724,
-      "prs": 50,
+      "contributions": 2857,
+      "commits": 2735,
+      "prs": 47,
       "company": "-",
       "organizations": []
     },
     {
       "rank": 28,
-      "name": "Almaz",
-      "login": "monosans",
-      "avatar_url": "https://avatars.githubusercontent.com/u/76561516?v=4",
-      "contributions": 2824,
-      "commits": 2032,
-      "prs": 762,
-      "company": "@djlint",
-      "organizations": [
-        "djlint"
-      ]
-    },
-    {
-      "rank": 29,
       "name": "MaxMur",
       "login": "TheMaxMur",
       "avatar_url": "https://avatars.githubusercontent.com/u/31189199?u=6a1a6af9da62c517405304df37d0d1829ede3d5e\u0026v=4",
-      "contributions": 2821,
-      "commits": 2681,
-      "prs": 61,
+      "contributions": 2853,
+      "commits": 2703,
+      "prs": 68,
       "company": "QmFjaGVsb3IgLyBEZXZPcHM=",
       "organizations": [
         "NixOS",
@@ -393,110 +374,154 @@
       ]
     },
     {
-      "rank": 30,
-      "name": "Denis Stepulenok",
-      "login": "stden",
-      "avatar_url": "https://avatars.githubusercontent.com/u/435009?v=4",
-      "contributions": 2786,
-      "commits": 2617,
-      "prs": 139,
-      "company": "СПбГЭТУ \"ЛЭТИ\"",
-      "organizations": []
+      "rank": 29,
+      "name": "Sergey",
+      "login": "wopox1337",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18553678?u=c4bae243800a1816234d3820b7250c7669d9876b\u0026v=4",
+      "contributions": 2757,
+      "commits": 1608,
+      "prs": 737,
+      "company": "@rehlds @OnMoon @DevCSru @hlds-run",
+      "organizations": [
+        "rehlds"
+      ]
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "K900",
       "login": "K900",
       "avatar_url": "https://avatars.githubusercontent.com/u/386765?u=b8b36610c1807bf3be1ced41fded95cc3e3a0d4e\u0026v=4",
-      "contributions": 2752,
-      "commits": 2168,
+      "contributions": 2743,
+      "commits": 2156,
       "prs": 471,
       "company": "-",
       "organizations": []
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "org",
       "login": "ogamespec",
       "avatar_url": "https://avatars.githubusercontent.com/u/5828819?u=65abaf6236ed97044dcd03d3042cc84ba1b6f565\u0026v=4",
-      "contributions": 2585,
-      "commits": 2094,
-      "prs": 303,
+      "contributions": 2621,
+      "commits": 2126,
+      "prs": 305,
       "company": "@emu-russia",
       "organizations": [
         "emu-russia"
       ]
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Gregor ",
       "login": "gregor-tokarev",
       "avatar_url": "https://avatars.githubusercontent.com/u/52395572?u=6030d6b100f233cf689bc7f64d66bd436399b986\u0026v=4",
-      "contributions": 2547,
-      "commits": 1892,
-      "prs": 428,
+      "contributions": 2555,
+      "commits": 1875,
+      "prs": 454,
       "company": "wb",
       "organizations": []
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "kurnakovv",
       "login": "kurnakovv",
       "avatar_url": "https://avatars.githubusercontent.com/u/59327306?u=1f290aa9932274b6588faede4a9f43c25e56d049\u0026v=4",
-      "contributions": 2512,
-      "commits": 2060,
-      "prs": 188,
+      "contributions": 2527,
+      "commits": 2067,
+      "prs": 194,
       "company": "@tiburon-research",
       "organizations": []
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "Kalashnikov Igor",
       "login": "silentroach",
       "avatar_url": "https://avatars.githubusercontent.com/u/166803?u=568bae54597f5832655f974e13935c54b2799036\u0026v=4",
-      "contributions": 2403,
-      "commits": 1211,
-      "prs": 555,
+      "contributions": 2488,
+      "commits": 1233,
+      "prs": 571,
       "company": "-",
       "organizations": []
     },
     {
-      "rank": 36,
+      "rank": 35,
       "name": "Sergey Starykh",
       "login": "tormozit",
       "avatar_url": "https://avatars.githubusercontent.com/u/11896251?u=94ece9eb707606c2b262617b76b61957f59dd9e5\u0026v=4",
-      "contributions": 2332,
-      "commits": 1191,
+      "contributions": 2432,
+      "commits": 1225,
       "prs": 7,
       "company": "-",
       "organizations": []
     },
     {
-      "rank": 37,
+      "rank": 36,
       "name": "Sergey S. Volkov",
       "login": "js2me",
       "avatar_url": "https://avatars.githubusercontent.com/u/16340911?u=0b86735638fe0dc42ea6e9f046d130a38edf274a\u0026v=4",
-      "contributions": 2329,
-      "commits": 2184,
-      "prs": 92,
+      "contributions": 2384,
+      "commits": 2230,
+      "prs": 99,
       "company": "VK",
       "organizations": [
         "acacode"
       ]
     },
     {
+      "rank": 37,
+      "name": "Adel Nizamutdinov",
+      "login": "meoyawn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1594148?u=30d8dbcb6c7d96d1a3d373dd35514fc57c493a5a\u0026v=4",
+      "contributions": 2229,
+      "commits": 1961,
+      "prs": 145,
+      "company": "@listenbox",
+      "organizations": [
+        "listenbox",
+        "arrowboxco"
+      ]
+    },
+    {
       "rank": 38,
+      "name": "Alexandr Chernyaev",
+      "login": "tabuna",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5102591?u=12ce7cf5dcd0d62cbab40642936558ec694ef5b2\u0026v=4",
+      "contributions": 2200,
+      "commits": 1939,
+      "prs": 226,
+      "company": "@LaravelRUS",
+      "organizations": [
+        "LaravelRUS",
+        "orchidsoftware",
+        "PenateDB",
+        "sajya",
+        "cagilo"
+      ]
+    },
+    {
+      "rank": 39,
       "name": "Marley",
       "login": "webmakaka",
       "avatar_url": "https://avatars.githubusercontent.com/u/10372159?u=3a42b1000f71ee937895fa6fceb43bb080ffccc7\u0026v=4",
-      "contributions": 2174,
-      "commits": 2108,
+      "contributions": 2164,
+      "commits": 2098,
       "prs": 12,
       "company": "-",
       "organizations": []
     },
     {
-      "rank": 39,
+      "rank": 40,
+      "name": "vadv",
+      "login": "vadv",
+      "avatar_url": "https://avatars.githubusercontent.com/u/539450?u=85c48e80eda9cfc2ae81441820dcec5027f95622\u0026v=4",
+      "contributions": 2104,
+      "commits": 1482,
+      "prs": 553,
+      "company": "-",
+      "organizations": []
+    },
+    {
+      "rank": 41,
       "name": "nmzik",
       "login": "Nmzik",
       "avatar_url": "https://avatars.githubusercontent.com/u/691945?v=4",
@@ -507,50 +532,23 @@
       "organizations": []
     },
     {
-      "rank": 40,
-      "name": "vadv",
-      "login": "vadv",
-      "avatar_url": "https://avatars.githubusercontent.com/u/539450?u=85c48e80eda9cfc2ae81441820dcec5027f95622\u0026v=4",
-      "contributions": 2052,
-      "commits": 1437,
-      "prs": 546,
+      "rank": 42,
+      "name": "Ilya Maslennikov",
+      "login": "xrip",
+      "avatar_url": "https://avatars.githubusercontent.com/u/420432?u=a85f8e3baa9da12b475a9d7bafdeb8db649edc51\u0026v=4",
+      "contributions": 1956,
+      "commits": 1808,
+      "prs": 68,
       "company": "-",
       "organizations": []
-    },
-    {
-      "rank": 41,
-      "name": "Adel Nizamutdinov",
-      "login": "meoyawn",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1594148?u=30d8dbcb6c7d96d1a3d373dd35514fc57c493a5a\u0026v=4",
-      "contributions": 2038,
-      "commits": 1829,
-      "prs": 117,
-      "company": "@listenbox",
-      "organizations": [
-        "listenbox",
-        "arrowboxco"
-      ]
-    },
-    {
-      "rank": 42,
-      "name": "Sergey",
-      "login": "wopox1337",
-      "avatar_url": "https://avatars.githubusercontent.com/u/18553678?u=c4bae243800a1816234d3820b7250c7669d9876b\u0026v=4",
-      "contributions": 1978,
-      "commits": 1137,
-      "prs": 580,
-      "company": "@rehlds @OnMoon @DevCSru @hlds-run",
-      "organizations": [
-        "rehlds"
-      ]
     },
     {
       "rank": 43,
       "name": "Sergey B Kirpichev",
       "login": "skirpichev",
       "avatar_url": "https://avatars.githubusercontent.com/u/2155800?u=894638833754cb0dd7e084ec2850cd6055fb8b6c\u0026v=4",
-      "contributions": 1976,
-      "commits": 1252,
+      "contributions": 1949,
+      "commits": 1232,
       "prs": 305,
       "company": "@python",
       "organizations": [
@@ -562,40 +560,12 @@
     },
     {
       "rank": 44,
-      "name": "Ilya Maslennikov",
-      "login": "xrip",
-      "avatar_url": "https://avatars.githubusercontent.com/u/420432?u=a85f8e3baa9da12b475a9d7bafdeb8db649edc51\u0026v=4",
-      "contributions": 1957,
-      "commits": 1808,
-      "prs": 68,
-      "company": "-",
-      "organizations": []
-    },
-    {
-      "rank": 45,
-      "name": "Alexandr Chernyaev",
-      "login": "tabuna",
-      "avatar_url": "https://avatars.githubusercontent.com/u/5102591?u=12ce7cf5dcd0d62cbab40642936558ec694ef5b2\u0026v=4",
-      "contributions": 1912,
-      "commits": 1703,
-      "prs": 191,
-      "company": "@LaravelRUS",
-      "organizations": [
-        "LaravelRUS",
-        "orchidsoftware",
-        "PenateDB",
-        "sajya",
-        "cagilo"
-      ]
-    },
-    {
-      "rank": 46,
       "name": "Semyon",
       "login": "gsvgit",
       "avatar_url": "https://avatars.githubusercontent.com/u/106816?v=4",
-      "contributions": 1871,
-      "commits": 1190,
-      "prs": 43,
+      "contributions": 1883,
+      "commits": 1185,
+      "prs": 44,
       "company": "Saint-Petersburg State University",
       "organizations": [
         "fsprojects",
@@ -606,12 +576,12 @@
       ]
     },
     {
-      "rank": 47,
+      "rank": 45,
       "name": "Roman Shapiro",
       "login": "rds1983",
       "avatar_url": "https://avatars.githubusercontent.com/u/1057289?u=eb3c39968e43706aa3c7921900c73082d13df3e8\u0026v=4",
-      "contributions": 1841,
-      "commits": 1747,
+      "contributions": 1837,
+      "commits": 1743,
       "prs": 4,
       "company": "@StbSharp",
       "organizations": [
@@ -620,23 +590,12 @@
       ]
     },
     {
-      "rank": 48,
-      "name": "Fedor Lizunkov",
-      "login": "slacky1965",
-      "avatar_url": "https://avatars.githubusercontent.com/u/28629969?u=2bd7b671a358f09b8cd10d9eafcad180634bf0f8\u0026v=4",
-      "contributions": 1811,
-      "commits": 1591,
-      "prs": 200,
-      "company": "-",
-      "organizations": []
-    },
-    {
-      "rank": 49,
+      "rank": 46,
       "name": "Marcus W Beck",
       "login": "fawda123",
       "avatar_url": "https://avatars.githubusercontent.com/u/3086881?u=7e6f1b248743b4af7d67513b9f497d2ceb8fb72d\u0026v=4",
-      "contributions": 1810,
-      "commits": 1778,
+      "contributions": 1804,
+      "commits": 1773,
       "prs": 7,
       "company": "Tampa Bay Estuary Program",
       "organizations": [
@@ -648,23 +607,45 @@
       ]
     },
     {
-      "rank": 50,
+      "rank": 47,
+      "name": "Fedor Lizunkov",
+      "login": "slacky1965",
+      "avatar_url": "https://avatars.githubusercontent.com/u/28629969?u=2bd7b671a358f09b8cd10d9eafcad180634bf0f8\u0026v=4",
+      "contributions": 1797,
+      "commits": 1580,
+      "prs": 197,
+      "company": "-",
+      "organizations": []
+    },
+    {
+      "rank": 48,
+      "name": "Kirill Gavrilov Tartynskih",
+      "login": "gkv311",
+      "avatar_url": "https://avatars.githubusercontent.com/u/851453?u=6d1f4ef88dc883c4f6fe1e79eecb70e114fe6a62\u0026v=4",
+      "contributions": 1717,
+      "commits": 1679,
+      "prs": 6,
+      "company": "-",
+      "organizations": []
+    },
+    {
+      "rank": 49,
       "name": "Mikhail Alabugin",
       "login": "1t1sCooL",
       "avatar_url": "https://avatars.githubusercontent.com/u/137305666?u=dee20347eb1beec9ce6ac739cc344017d5d11188\u0026v=4",
-      "contributions": 1665,
-      "commits": 1371,
-      "prs": 212,
+      "contributions": 1669,
+      "commits": 1374,
+      "prs": 213,
       "company": "globalpay",
       "organizations": []
     },
     {
-      "rank": 51,
+      "rank": 50,
       "name": "Rimuru",
       "login": "RimuruDev",
       "avatar_url": "https://avatars.githubusercontent.com/u/85500556?u=2231da5c80037271f396808f4ca8e789eeb79162\u0026v=4",
-      "contributions": 1644,
-      "commits": 1580,
+      "contributions": 1624,
+      "commits": 1562,
       "prs": 12,
       "company": "@Rimuru-Dev",
       "organizations": [
@@ -672,7 +653,37 @@
       ]
     },
     {
+      "rank": 51,
+      "name": "Suren Khorenyan",
+      "login": "mahenzon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20804158?v=4",
+      "contributions": 1570,
+      "commits": 1500,
+      "prs": 37,
+      "company": "@yandex; ex @VKCOM; ex @mts-ai; ex @ClaimerApp; ex @AdCombo",
+      "organizations": [
+        "botometr",
+        "Telegram-Bot-FAQ",
+        "mts-ai"
+      ]
+    },
+    {
       "rank": 52,
+      "name": "Kirill Klenov",
+      "login": "klen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/90699?u=24470371fff67c9f17f280d8321a698f5c3f4351\u0026v=4",
+      "contributions": 1542,
+      "commits": 1534,
+      "prs": 3,
+      "company": "home",
+      "organizations": [
+        "code-beatles",
+        "Stouts",
+        "Dipsomaniac"
+      ]
+    },
+    {
+      "rank": 53,
       "name": "Viacheslav Mezentsev",
       "login": "ViacheslavMezentsev",
       "avatar_url": "https://avatars.githubusercontent.com/u/942421?u=4330a9c811cda97819d04ed018c8d300d20d3483\u0026v=4",
@@ -683,38 +694,23 @@
       "organizations": []
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "Vadim Pisarevsky",
       "login": "vpisarev",
       "avatar_url": "https://avatars.githubusercontent.com/u/2110786?u=c2e6d7949ad8d5b897066d660e2c403a88c4c59e\u0026v=4",
-      "contributions": 1510,
+      "contributions": 1511,
       "commits": 1308,
       "prs": 53,
       "company": "-",
       "organizations": []
     },
     {
-      "rank": 54,
-      "name": "Kirill Klenov",
-      "login": "klen",
-      "avatar_url": "https://avatars.githubusercontent.com/u/90699?u=24470371fff67c9f17f280d8321a698f5c3f4351\u0026v=4",
-      "contributions": 1506,
-      "commits": 1498,
-      "prs": 3,
-      "company": "home",
-      "organizations": [
-        "code-beatles",
-        "Stouts",
-        "Dipsomaniac"
-      ]
-    },
-    {
       "rank": 55,
       "name": "Дмитрий Карих",
       "login": "TheDrHax",
       "avatar_url": "https://avatars.githubusercontent.com/u/6968908?u=5aff12c9681d3ffdd9d8621b7b0e076bf28a93b4\u0026v=4",
-      "contributions": 1481,
-      "commits": 1479,
+      "contributions": 1509,
+      "commits": 1506,
       "prs": 0,
       "company": "@mosmetro-android",
       "organizations": [
@@ -727,60 +723,73 @@
       "name": "ak-git",
       "login": "ak-git",
       "avatar_url": "https://avatars.githubusercontent.com/u/655487?v=4",
-      "contributions": 1481,
-      "commits": 1480,
+      "contributions": 1458,
+      "commits": 1457,
       "prs": 0,
       "company": "Bauman Moscow State Technical University",
       "organizations": []
     },
     {
       "rank": 57,
-      "name": "Orange++",
-      "login": "orange-cpp",
-      "avatar_url": "https://avatars.githubusercontent.com/u/59374393?u=ade26862917b4ab1d4c71fbba88b2ef6f5dc373a\u0026v=4",
-      "contributions": 1476,
-      "commits": 1376,
-      "prs": 79,
-      "company": "libomath.org",
-      "organizations": []
-    },
-    {
-      "rank": 58,
       "name": "Vitaliy",
       "login": "kuviman",
       "avatar_url": "https://avatars.githubusercontent.com/u/5872782?u=2acc9ecb7dfd115ad59f4aa3c269ade648a77de1\u0026v=4",
-      "contributions": 1465,
-      "commits": 1415,
-      "prs": 7,
+      "contributions": 1453,
+      "commits": 1409,
+      "prs": 8,
       "company": "@kast-lang",
       "organizations": [
         "kast-lang"
       ]
     },
     {
+      "rank": 58,
+      "name": "Gavin Stark",
+      "login": "gstark",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2607?u=7b133e6ba2178663286b7190dcaaba5c2e50498f\u0026v=4",
+      "contributions": 1446,
+      "commits": 1319,
+      "prs": 71,
+      "company": "@TampaRuby",
+      "organizations": [
+        "TampaRuby"
+      ]
+    },
+    {
       "rank": 59,
-      "name": "Sega",
-      "login": "Sega757",
-      "avatar_url": "https://avatars.githubusercontent.com/u/110115549?u=246413380c531c8bd138e2ba98bbda74ff645043\u0026v=4",
-      "contributions": 1417,
-      "commits": 447,
-      "prs": 941,
+      "name": "Ilya Ilyinykh",
+      "login": "IlyasYOY",
+      "avatar_url": "https://avatars.githubusercontent.com/u/18665585?u=aa2918e2238605b9ffc20faacfc35b7ab5f5cfd6\u0026v=4",
+      "contributions": 1445,
+      "commits": 1268,
+      "prs": 118,
       "company": "-",
       "organizations": []
     },
     {
       "rank": 60,
-      "name": "Ilya Ilyinykh",
-      "login": "IlyasYOY",
-      "avatar_url": "https://avatars.githubusercontent.com/u/18665585?u=aa2918e2238605b9ffc20faacfc35b7ab5f5cfd6\u0026v=4",
-      "contributions": 1388,
-      "commits": 1240,
-      "prs": 87,
+      "name": "Sega",
+      "login": "Sega757",
+      "avatar_url": "https://avatars.githubusercontent.com/u/110115549?u=246413380c531c8bd138e2ba98bbda74ff645043\u0026v=4",
+      "contributions": 1439,
+      "commits": 459,
+      "prs": 946,
       "company": "-",
       "organizations": []
     },
     {
       "rank": 61,
+      "name": "Orange++",
+      "login": "orange-cpp",
+      "avatar_url": "https://avatars.githubusercontent.com/u/59374393?u=ade26862917b4ab1d4c71fbba88b2ef6f5dc373a\u0026v=4",
+      "contributions": 1417,
+      "commits": 1319,
+      "prs": 77,
+      "company": "libomath.org",
+      "organizations": []
+    },
+    {
+      "rank": 62,
       "name": "Andrey Moskvitin",
       "login": "archimag",
       "avatar_url": "https://avatars.githubusercontent.com/u/84920?v=4",
@@ -791,12 +800,12 @@
       "organizations": []
     },
     {
-      "rank": 62,
+      "rank": 63,
       "name": "BlackRose",
       "login": "LoneStamp",
       "avatar_url": "https://avatars.githubusercontent.com/u/170086549?u=65407621e7325cb89ed5ac54c7588aafd87faba8\u0026v=4",
-      "contributions": 1356,
-      "commits": 1304,
+      "contributions": 1352,
+      "commits": 1300,
       "prs": 15,
       "company": "@BlackBlazent @BCICDIS",
       "organizations": [
@@ -806,12 +815,12 @@
       ]
     },
     {
-      "rank": 63,
+      "rank": 64,
       "name": "Dmitry Ananev",
       "login": "Demonrux",
       "avatar_url": "https://avatars.githubusercontent.com/u/214517475?u=56d813e8e37abe09d3d8322f4fd7c5de4091e645\u0026v=4",
-      "contributions": 1346,
-      "commits": 1245,
+      "contributions": 1328,
+      "commits": 1228,
       "prs": 61,
       "company": "Open to work",
       "organizations": [
@@ -819,25 +828,14 @@
       ]
     },
     {
-      "rank": 64,
-      "name": "Denis Samatov",
-      "login": "denis-samatov",
-      "avatar_url": "https://avatars.githubusercontent.com/u/98321287?u=c9944056c24410ae65fd1e01be7ff453e17607f7\u0026v=4",
-      "contributions": 1264,
-      "commits": 914,
-      "prs": 322,
-      "company": "-",
-      "organizations": []
-    },
-    {
       "rank": 65,
-      "name": "maruki00",
-      "login": "maruki00",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23297924?u=afe504b31641e2c3d02e1a12d656f62ff3c72b73\u0026v=4",
-      "contributions": 1260,
-      "commits": 1253,
-      "prs": 5,
-      "company": "-",
+      "name": "Ethosa",
+      "login": "Ethosa",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49402667?u=9e696061484368c0d94cfbea68f31f1964f2c1d3\u0026v=4",
+      "contributions": 1277,
+      "commits": 1271,
+      "prs": 0,
+      "company": "@HapticX",
       "organizations": []
     },
     {
@@ -845,8 +843,8 @@
       "name": "Vitaliy Novichkov",
       "login": "Wohlstand",
       "avatar_url": "https://avatars.githubusercontent.com/u/6751442?u=0e6a91d0a31ff6fd7af5fdc0f73679ffa7afc8b1\u0026v=4",
-      "contributions": 1246,
-      "commits": 1111,
+      "contributions": 1269,
+      "commits": 1128,
       "prs": 24,
       "company": "@WohlSoft",
       "organizations": [
@@ -857,75 +855,47 @@
     },
     {
       "rank": 67,
-      "name": "Suren Khorenyan",
-      "login": "mahenzon",
-      "avatar_url": "https://avatars.githubusercontent.com/u/20804158?v=4",
-      "contributions": 1214,
-      "commits": 1154,
-      "prs": 28,
-      "company": "@yandex; ex @VKCOM; ex @mts-ai; ex @ClaimerApp; ex @AdCombo",
-      "organizations": [
-        "botometr",
-        "Telegram-Bot-FAQ",
-        "mts-ai"
-      ]
+      "name": "Denis Samatov",
+      "login": "denis-samatov",
+      "avatar_url": "https://avatars.githubusercontent.com/u/98321287?u=c9944056c24410ae65fd1e01be7ff453e17607f7\u0026v=4",
+      "contributions": 1262,
+      "commits": 912,
+      "prs": 322,
+      "company": "-",
+      "organizations": []
     },
     {
       "rank": 68,
+      "name": "maruki00",
+      "login": "maruki00",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23297924?u=afe504b31641e2c3d02e1a12d656f62ff3c72b73\u0026v=4",
+      "contributions": 1260,
+      "commits": 1253,
+      "prs": 5,
+      "company": "-",
+      "organizations": []
+    },
+    {
+      "rank": 69,
       "name": "Vladislav Kurenkov",
       "login": "vkurenkov",
       "avatar_url": "https://avatars.githubusercontent.com/u/4092658?u=189487978dea52e529862791ad48ae32d0e389be\u0026v=4",
-      "contributions": 1208,
-      "commits": 1097,
-      "prs": 106,
+      "contributions": 1228,
+      "commits": 1106,
+      "prs": 115,
       "company": "@dunnolab",
       "organizations": [
         "dunnolab"
       ]
     },
     {
-      "rank": 69,
-      "name": "Kirill Vasin",
-      "login": "JerryI",
-      "avatar_url": "https://avatars.githubusercontent.com/u/4111822?u=0b24ea3ddf7e51af8dc3c413c30f2416617cbf8b\u0026v=4",
-      "contributions": 1205,
-      "commits": 1145,
-      "prs": 26,
-      "company": "Augsburg University",
-      "organizations": [
-        "WLJSTeam"
-      ]
-    },
-    {
       "rank": 70,
-      "name": "IgorTimofeev",
-      "login": "IgorTimofeev",
-      "avatar_url": "https://avatars.githubusercontent.com/u/11760002?u=d6a5bdb63d1eed9e1fb63c6f0fcfe15e4e634038\u0026v=4",
-      "contributions": 1189,
-      "commits": 1160,
-      "prs": 7,
-      "company": "Soprano Instruments S.R.L.",
-      "organizations": []
-    },
-    {
-      "rank": 71,
-      "name": "Pautov Leonid",
-      "login": "Pr-Mex",
-      "avatar_url": "https://avatars.githubusercontent.com/u/8627416?u=b1a47c9894a0d1fcf83a2eda0b9d4edb4d62182b\u0026v=4",
-      "contributions": 1179,
-      "commits": 977,
-      "prs": 13,
-      "company": "-",
-      "organizations": []
-    },
-    {
-      "rank": 72,
       "name": "Alexandr Epaneshnikov",
       "login": "alex19EP",
       "avatar_url": "https://avatars.githubusercontent.com/u/4889846?u=3a30e7312605794abc3bc8af885dc54b1d97d343\u0026v=4",
-      "contributions": 1169,
-      "commits": 1057,
-      "prs": 73,
+      "contributions": 1192,
+      "commits": 1074,
+      "prs": 79,
       "company": "@archlinux",
       "organizations": [
         "archlinux",
@@ -935,39 +905,24 @@
       ]
     },
     {
-      "rank": 73,
-      "name": "Gavin Stark",
-      "login": "gstark",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2607?u=7b133e6ba2178663286b7190dcaaba5c2e50498f\u0026v=4",
-      "contributions": 1168,
-      "commits": 1050,
-      "prs": 70,
-      "company": "@TampaRuby",
-      "organizations": [
-        "TampaRuby"
-      ]
+      "rank": 71,
+      "name": "IgorTimofeev",
+      "login": "IgorTimofeev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11760002?u=d6a5bdb63d1eed9e1fb63c6f0fcfe15e4e634038\u0026v=4",
+      "contributions": 1183,
+      "commits": 1154,
+      "prs": 7,
+      "company": "Soprano Instruments S.R.L.",
+      "organizations": []
     },
     {
-      "rank": 74,
-      "name": "Ivan Maidanski",
-      "login": "ivmai",
-      "avatar_url": "https://avatars.githubusercontent.com/u/460469?v=4",
-      "contributions": 1163,
-      "commits": 977,
-      "prs": 141,
-      "company": "Samsung",
-      "organizations": [
-        "bdwgc"
-      ]
-    },
-    {
-      "rank": 75,
+      "rank": 72,
       "name": "Dmitry Stepanov",
       "login": "mrDIMAS",
       "avatar_url": "https://avatars.githubusercontent.com/u/2785135?u=1c6ef5b82b9394789d79096c5b6ccff377b53481\u0026v=4",
-      "contributions": 1134,
-      "commits": 1111,
-      "prs": 5,
+      "contributions": 1146,
+      "commits": 1122,
+      "prs": 6,
       "company": "@FyroxEngine",
       "organizations": [
         "FyroxEngine",
@@ -975,15 +930,52 @@
       ]
     },
     {
-      "rank": 76,
+      "rank": 73,
+      "name": "Ivan Maidanski",
+      "login": "ivmai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/460469?v=4",
+      "contributions": 1144,
+      "commits": 955,
+      "prs": 140,
+      "company": "Samsung",
+      "organizations": [
+        "bdwgc"
+      ]
+    },
+    {
+      "rank": 74,
+      "name": "Pautov Leonid",
+      "login": "Pr-Mex",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8627416?u=b1a47c9894a0d1fcf83a2eda0b9d4edb4d62182b\u0026v=4",
+      "contributions": 1143,
+      "commits": 944,
+      "prs": 14,
+      "company": "-",
+      "organizations": []
+    },
+    {
+      "rank": 75,
       "name": "Vladimir Cores",
       "login": "VladimirCores",
       "avatar_url": "https://avatars.githubusercontent.com/u/442111?u=6593c8e1beb83295509191d0e069ae0f97d37508\u0026v=4",
-      "contributions": 1133,
-      "commits": 1003,
+      "contributions": 1135,
+      "commits": 1005,
       "prs": 55,
       "company": "-",
       "organizations": []
+    },
+    {
+      "rank": 76,
+      "name": "Pavel Strakhov",
+      "login": "Riateche",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1740713?u=5edb1b31932ca2644effb7794854dac358c981f0\u0026v=4",
+      "contributions": 1134,
+      "commits": 981,
+      "prs": 109,
+      "company": "Moscow Institute of Physics and Technology",
+      "organizations": [
+        "rust-qt"
+      ]
     },
     {
       "rank": 77,
@@ -1000,11 +992,22 @@
     },
     {
       "rank": 78,
+      "name": "Maksim Rozhkov",
+      "login": "Kerminator1973",
+      "avatar_url": "https://avatars.githubusercontent.com/u/32524563?u=eb93f09199ef400a0dfe598768a9fe08f53e7ac3\u0026v=4",
+      "contributions": 1097,
+      "commits": 1076,
+      "prs": 1,
+      "company": "DORS",
+      "organizations": []
+    },
+    {
+      "rank": 79,
       "name": "Victor Smirnov",
       "login": "vityaman",
       "avatar_url": "https://avatars.githubusercontent.com/u/53015676?u=725299ee595237d4a0fac8bfb7119d1b0f3eab29\u0026v=4",
-      "contributions": 1114,
-      "commits": 874,
+      "contributions": 1092,
+      "commits": 852,
       "prs": 107,
       "company": "ITMO University",
       "organizations": [
@@ -1013,36 +1016,25 @@
       ]
     },
     {
-      "rank": 79,
-      "name": "Kirill Gavrilov Tartynskih",
-      "login": "gkv311",
-      "avatar_url": "https://avatars.githubusercontent.com/u/851453?u=6d1f4ef88dc883c4f6fe1e79eecb70e114fe6a62\u0026v=4",
-      "contributions": 1113,
-      "commits": 1077,
-      "prs": 5,
-      "company": "-",
-      "organizations": []
-    },
-    {
       "rank": 80,
-      "name": "Maksim Rozhkov",
-      "login": "Kerminator1973",
-      "avatar_url": "https://avatars.githubusercontent.com/u/32524563?u=eb93f09199ef400a0dfe598768a9fe08f53e7ac3\u0026v=4",
-      "contributions": 1106,
-      "commits": 1085,
-      "prs": 1,
-      "company": "DORS",
+      "name": "Anton Larichev",
+      "login": "AlariCode",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2528600?u=34f637b6972a8a5a0043635d64d02912d87bc623\u0026v=4",
+      "contributions": 1092,
+      "commits": 978,
+      "prs": 44,
+      "company": "PupleSchool",
       "organizations": []
     },
     {
       "rank": 81,
-      "name": "Ethosa",
-      "login": "Ethosa",
-      "avatar_url": "https://avatars.githubusercontent.com/u/49402667?u=9e696061484368c0d94cfbea68f31f1964f2c1d3\u0026v=4",
-      "contributions": 1062,
-      "commits": 1055,
+      "name": "Ilya Petrash",
+      "login": "gil9red",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6244078?v=4",
+      "contributions": 1074,
+      "commits": 1062,
       "prs": 1,
-      "company": "@HapticX",
+      "company": "Compass Plus Ltd.",
       "organizations": []
     },
     {
@@ -1050,8 +1042,8 @@
       "name": "Mark Shevchenko",
       "login": "markshevchenko",
       "avatar_url": "https://avatars.githubusercontent.com/u/10639110?v=4",
-      "contributions": 1047,
-      "commits": 991,
+      "contributions": 1065,
+      "commits": 1009,
       "prs": 22,
       "company": "@progmsk",
       "organizations": [
@@ -1060,52 +1052,41 @@
     },
     {
       "rank": 83,
-      "name": "Ilya Petrash",
-      "login": "gil9red",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6244078?v=4",
-      "contributions": 1040,
-      "commits": 1029,
-      "prs": 1,
-      "company": "Compass Plus Ltd.",
+      "name": "NLObP",
+      "login": "NL0bP",
+      "avatar_url": "https://avatars.githubusercontent.com/u/38990417?u=b95df7e34ae4e3b8bf248088450788f8872d67c0\u0026v=4",
+      "contributions": 1063,
+      "commits": 984,
+      "prs": 25,
+      "company": "-",
       "organizations": []
     },
     {
       "rank": 84,
-      "name": "Anton Larichev",
-      "login": "AlariCode",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2528600?u=34f637b6972a8a5a0043635d64d02912d87bc623\u0026v=4",
-      "contributions": 1029,
-      "commits": 917,
-      "prs": 42,
-      "company": "PupleSchool",
-      "organizations": []
-    },
-    {
-      "rank": 85,
       "name": "Aleksandr Poliakov",
       "login": "artwist-polyakov",
       "avatar_url": "https://avatars.githubusercontent.com/u/42345388?u=e18a6297890fa5e3d83707c1e5b28eb47f783147\u0026v=4",
-      "contributions": 1001,
-      "commits": 726,
-      "prs": 200,
+      "contributions": 1030,
+      "commits": 742,
+      "prs": 209,
       "company": "Zoomkit",
       "organizations": []
     },
     {
-      "rank": 86,
-      "name": "TrashboxBobylev",
-      "login": "TrashboxBobylev",
-      "avatar_url": "https://avatars.githubusercontent.com/u/22856970?u=4554a639a68a8c1070e31c5ecbb1422f2c9162d6\u0026v=4",
-      "contributions": 998,
-      "commits": 990,
-      "prs": 1,
-      "company": "@DoukutsuRandamu",
+      "rank": 85,
+      "name": "Dmitry Stogov",
+      "login": "dstogov",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2510034?v=4",
+      "contributions": 1005,
+      "commits": 764,
+      "prs": 53,
+      "company": "@php",
       "organizations": [
-        "DoukutsuRandamu"
+        "php"
       ]
     },
     {
-      "rank": 87,
+      "rank": 86,
       "name": "Vladilen Minin",
       "login": "vladilenm",
       "avatar_url": "https://avatars.githubusercontent.com/u/11278675?u=2c6b571cd78b561b739bca16512b2c902677b65e\u0026v=4",
@@ -1116,102 +1097,47 @@
       "organizations": []
     },
     {
-      "rank": 88,
-      "name": "Dmitry Stogov",
-      "login": "dstogov",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2510034?v=4",
-      "contributions": 966,
-      "commits": 748,
-      "prs": 53,
-      "company": "@php",
+      "rank": 87,
+      "name": "TrashboxBobylev",
+      "login": "TrashboxBobylev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22856970?u=4554a639a68a8c1070e31c5ecbb1422f2c9162d6\u0026v=4",
+      "contributions": 977,
+      "commits": 970,
+      "prs": 1,
+      "company": "@DoukutsuRandamu",
       "organizations": [
-        "php"
+        "DoukutsuRandamu"
       ]
+    },
+    {
+      "rank": 88,
+      "name": "Denis Chernov",
+      "login": "Sdju",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11253427?u=ce37ad062783731e0fbe52d522c6ed4c6a0515f4\u0026v=4",
+      "contributions": 975,
+      "commits": 898,
+      "prs": 49,
+      "company": "-",
+      "organizations": []
     },
     {
       "rank": 89,
       "name": "Artur Kryukov",
       "login": "BigKAA",
       "avatar_url": "https://avatars.githubusercontent.com/u/60059562?u=95bc413732595ee7939d36715b9281d1e94b8ef2\u0026v=4",
-      "contributions": 948,
+      "contributions": 950,
       "commits": 922,
-      "prs": 11,
+      "prs": 12,
       "company": "-",
       "organizations": []
     },
     {
       "rank": 90,
-      "name": "Vasilii Karpenko",
-      "login": "invweb",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2270351?u=5fd0ee4b8d967b185bb94efdd1dcb0cdbaa0e8e6\u0026v=4",
-      "contributions": 941,
-      "commits": 875,
-      "prs": 4,
-      "company": "Mobile solutions group",
-      "organizations": []
-    },
-    {
-      "rank": 91,
-      "name": "Starinin Andrey",
-      "login": "anst-foto",
-      "avatar_url": "https://avatars.githubusercontent.com/u/8177749?u=a10c1ad42419f75cd323e31804e5e7f193d59b9a\u0026v=4",
-      "contributions": 940,
-      "commits": 721,
-      "prs": 19,
-      "company": "@it-top-vrn",
-      "organizations": [
-        "it-top-vrn",
-        "IT-za-Edu"
-      ]
-    },
-    {
-      "rank": 92,
-      "name": "Vasiliy Stelmachenok",
-      "login": "ventureoo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/92667539?v=4",
-      "contributions": 928,
-      "commits": 589,
-      "prs": 134,
-      "company": "@CachyOS",
-      "organizations": [
-        "CachyOS"
-      ]
-    },
-    {
-      "rank": 93,
-      "name": "Vitalij Ryndin",
-      "login": "crashmax-dev",
-      "avatar_url": "https://avatars.githubusercontent.com/u/15673111?u=5ceaa6fc28348379cb8612b86d96687af9a7119a\u0026v=4",
-      "contributions": 923,
-      "commits": 899,
-      "prs": 17,
-      "company": "@spaces-dev",
-      "organizations": [
-        "spaces-dev",
-        "atestacraft",
-        "yoloforks",
-        "gigachad-dev",
-        "zero-dependency"
-      ]
-    },
-    {
-      "rank": 94,
-      "name": "Toil",
-      "login": "ilyhalight",
-      "avatar_url": "https://avatars.githubusercontent.com/u/62353659?u=3ac1c77066fa3d1d120885dae2b10e3487082729\u0026v=4",
-      "contributions": 917,
-      "commits": 802,
-      "prs": 33,
-      "company": "-",
-      "organizations": []
-    },
-    {
-      "rank": 95,
       "name": "Igor Starikov",
       "login": "idlesign",
       "avatar_url": "https://avatars.githubusercontent.com/u/145644?v=4",
-      "contributions": 890,
-      "commits": 862,
+      "contributions": 947,
+      "commits": 919,
       "prs": 3,
       "company": "@pypa",
       "organizations": [
@@ -1223,39 +1149,118 @@
       ]
     },
     {
-      "rank": 96,
+      "rank": 91,
       "name": "Vasiliy Tolstov",
       "login": "vtolstov",
       "avatar_url": "https://avatars.githubusercontent.com/u/481307?v=4",
-      "contributions": 885,
-      "commits": 817,
-      "prs": 54,
+      "contributions": 940,
+      "commits": 836,
+      "prs": 66,
       "company": "@unistack-org",
       "organizations": [
         "unistack-org"
       ]
     },
     {
-      "rank": 97,
+      "rank": 92,
+      "name": "Vasilii Karpenko",
+      "login": "invweb",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2270351?u=5fd0ee4b8d967b185bb94efdd1dcb0cdbaa0e8e6\u0026v=4",
+      "contributions": 937,
+      "commits": 871,
+      "prs": 4,
+      "company": "Mobile solutions group",
+      "organizations": []
+    },
+    {
+      "rank": 93,
+      "name": "Toil",
+      "login": "ilyhalight",
+      "avatar_url": "https://avatars.githubusercontent.com/u/62353659?u=3ac1c77066fa3d1d120885dae2b10e3487082729\u0026v=4",
+      "contributions": 933,
+      "commits": 818,
+      "prs": 33,
+      "company": "-",
+      "organizations": []
+    },
+    {
+      "rank": 94,
+      "name": "Starinin Andrey",
+      "login": "anst-foto",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8177749?u=a10c1ad42419f75cd323e31804e5e7f193d59b9a\u0026v=4",
+      "contributions": 931,
+      "commits": 720,
+      "prs": 20,
+      "company": "@it-top-vrn",
+      "organizations": [
+        "it-top-vrn",
+        "IT-za-Edu"
+      ]
+    },
+    {
+      "rank": 95,
       "name": "Alexander V. Wolf",
       "login": "alex-w",
       "avatar_url": "https://avatars.githubusercontent.com/u/88731?u=171144bbecfb981f15a77c28c55dd0130f608162\u0026v=4",
-      "contributions": 877,
-      "commits": 669,
-      "prs": 13,
+      "contributions": 929,
+      "commits": 694,
+      "prs": 23,
       "company": "Altai State Pedagogical University",
       "organizations": [
         "Stellarium"
       ]
     },
     {
+      "rank": 96,
+      "name": "Vitalij Ryndin",
+      "login": "crashmax-dev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15673111?u=5ceaa6fc28348379cb8612b86d96687af9a7119a\u0026v=4",
+      "contributions": 928,
+      "commits": 904,
+      "prs": 17,
+      "company": "@spaces-dev",
+      "organizations": [
+        "spaces-dev",
+        "atestacraft",
+        "yoloforks",
+        "gigachad-dev",
+        "zero-dependency"
+      ]
+    },
+    {
+      "rank": 97,
+      "name": "Max Vasiliev",
+      "login": "skammer",
+      "avatar_url": "https://avatars.githubusercontent.com/u/17655?v=4",
+      "contributions": 926,
+      "commits": 911,
+      "prs": 2,
+      "company": "@truckerpathteam",
+      "organizations": [
+        "IntegratorLLC"
+      ]
+    },
+    {
       "rank": 98,
+      "name": "Vasiliy Stelmachenok",
+      "login": "ventureoo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/92667539?v=4",
+      "contributions": 915,
+      "commits": 574,
+      "prs": 137,
+      "company": "@CachyOS",
+      "organizations": [
+        "CachyOS"
+      ]
+    },
+    {
+      "rank": 99,
       "name": "Biseuv Olzhas",
       "login": "dosymep",
       "avatar_url": "https://avatars.githubusercontent.com/u/5417225?u=b0ad29d3fe2d62374cc972ca1098190c410cff28\u0026v=4",
-      "contributions": 873,
-      "commits": 398,
-      "prs": 218,
+      "contributions": 902,
+      "commits": 411,
+      "prs": 230,
       "company": "dosymep",
       "organizations": [
         "AndroidStudyJam-Omsk2016",
@@ -1265,260 +1270,249 @@
       ]
     },
     {
-      "rank": 99,
-      "name": "Denis Chernov",
-      "login": "Sdju",
-      "avatar_url": "https://avatars.githubusercontent.com/u/11253427?u=ce37ad062783731e0fbe52d522c6ed4c6a0515f4\u0026v=4",
-      "contributions": 870,
-      "commits": 793,
-      "prs": 49,
-      "company": "-",
-      "organizations": []
-    },
-    {
       "rank": 100,
-      "name": "Makr",
-      "login": "MakrSas",
-      "avatar_url": "https://avatars.githubusercontent.com/u/58633902?u=a5e7734094557fc2749e14c7c4a4c3b5ec4134b8\u0026v=4",
-      "contributions": 869,
-      "commits": 809,
-      "prs": 18,
-      "company": "-",
+      "name": "Leeksov",
+      "login": "Leeksov",
+      "avatar_url": "https://avatars.githubusercontent.com/u/78694696?u=66632fd8a6c33aba9cbfae0695b5c53cf7f25ca0\u0026v=4",
+      "contributions": 896,
+      "commits": 830,
+      "prs": 6,
+      "company": "GLEProject",
       "organizations": []
     }
   ],
   "organizations": [
     {
       "rank": 1,
-      "name": "yellow-hammer",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 2,
-      "name": "nix-community",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 3,
-      "name": "orchidsoftware",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 4,
-      "name": "blackblazent",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 5,
-      "name": "wohlsoft",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 6,
-      "name": "yoloforks",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 7,
-      "name": "httpsoft",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 8,
-      "name": "gmpy2",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 9,
-      "name": "pyrevitlabs",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 10,
-      "name": "repseqio",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 11,
-      "name": "djarvur",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 12,
-      "name": "listenbox",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 13,
-      "name": "archlinux",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 14,
-      "name": "progmsk",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 15,
-      "name": "fyrox-book",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 16,
-      "name": "zero-dependency",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 17,
-      "name": "repseq",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 18,
-      "name": "atls-academy",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 19,
       "name": "yaccconstructor",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 20,
-      "name": "stbjava",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 21,
-      "name": "stouts",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 22,
-      "name": "botometr",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 23,
-      "name": "laravel-lang",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 24,
-      "name": "rhvoice",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 25,
-      "name": "hapticx",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 26,
-      "name": "yiisoft",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 27,
-      "name": "rehlds",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 28,
+      "rank": 2,
       "name": "lamagraph",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 29,
-      "name": "dunnolab",
+      "rank": 3,
+      "name": "dipsomaniac",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 30,
-      "name": "deltachat",
+      "rank": 4,
+      "name": "integratorllc",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 31,
-      "name": "thedrhax-dockerfiles",
+      "rank": 5,
+      "name": "ctlab",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 32,
-      "name": "ingvarconsulting",
+      "rank": 6,
+      "name": "yiisoft",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 33,
-      "name": "it-top-vrn",
+      "rank": 7,
+      "name": "dvurechensky-tools",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 34,
-      "name": "cachyos",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 35,
-      "name": "antigenomics",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 36,
+      "rank": 8,
       "name": "t8rin-dev",
       "members": 1,
       "impact": "Normal"
     },
     {
+      "rank": 9,
+      "name": "tampausers",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 10,
+      "name": "bcicdis",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 11,
+      "name": "linux-speakup",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 12,
+      "name": "progmsk",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 13,
+      "name": "package-wizard",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 14,
+      "name": "lizerium",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 15,
+      "name": "djarvur",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 16,
+      "name": "blackblazent",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 17,
+      "name": "gigachad-dev",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 18,
+      "name": "cachyos",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 19,
+      "name": "androidstudyjam-omsk2016",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 20,
+      "name": "webtor-io",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 21,
+      "name": "atls-design",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 22,
+      "name": "yoloforks",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 23,
+      "name": "zero-dependency",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 24,
+      "name": "stbjava",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 25,
+      "name": "thextech",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 26,
+      "name": "fyrox-book",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 27,
+      "name": "it-top-vrn",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 28,
+      "name": "deltachat",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 29,
+      "name": "nceas",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 30,
+      "name": "doukutsurandamu",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 31,
+      "name": "bim4everyone",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 32,
+      "name": "21ideas-org",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 33,
+      "name": "gmpy2",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 34,
+      "name": "rimuru-dev",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 35,
+      "name": "pypa",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 36,
+      "name": "unifier-of-systems",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
       "rank": 37,
-      "name": "unittestbot",
+      "name": "textorio",
       "members": 1,
       "impact": "Normal"
     },
     {
       "rank": 38,
-      "name": "yiisoft-contrib",
+      "name": "nixos",
       "members": 1,
       "impact": "Normal"
     },
     {
       "rank": 39,
-      "name": "arrowboxco",
+      "name": "acacode",
       "members": 1,
       "impact": "Normal"
     },
@@ -1530,361 +1524,361 @@
     },
     {
       "rank": 41,
-      "name": "frkn-dev",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 42,
-      "name": "zxcmod",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 43,
-      "name": "djlint",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 44,
-      "name": "emu-russia",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 45,
-      "name": "kast-lang",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 46,
-      "name": "bim4everyone",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 47,
-      "name": "webtor-io",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 48,
-      "name": "sparselinearalgebra",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 49,
-      "name": "epicmorgvault",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 50,
-      "name": "php",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 51,
-      "name": "idleboxed",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 52,
-      "name": "maxinevm",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 53,
-      "name": "hyoo-ru",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 54,
-      "name": "atls-design",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 55,
-      "name": "stbsharp",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 56,
-      "name": "thextech",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 57,
-      "name": "unistack-org",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 58,
-      "name": "graalvm-community",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 59,
-      "name": "libgme",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 60,
-      "name": "stellarium",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 61,
-      "name": "python",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 62,
-      "name": "tampausers",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 63,
-      "name": "cashbox-laravel",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 64,
-      "name": "nixos",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 65,
-      "name": "floridaseacar",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 66,
-      "name": "espeak-ng",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 67,
-      "name": "diofant",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 68,
       "name": "massbays-tech",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 69,
-      "name": "epicmorg",
+      "rank": 42,
+      "name": "ccc-network",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 70,
-      "name": "epicmorggames",
+      "rank": 43,
+      "name": "maxinevm",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 71,
-      "name": "chatmail",
+      "rank": 44,
+      "name": "repseq",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 72,
-      "name": "acacode",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 73,
-      "name": "penatedb",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 74,
-      "name": "mts-ai",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 75,
-      "name": "gigachad-dev",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 76,
-      "name": "bimopengroup",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 77,
-      "name": "21ideas-org",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 78,
-      "name": "epochcrysis",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 79,
-      "name": "it-za-edu",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 80,
-      "name": "rucorp",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 81,
-      "name": "t8rin-help",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 82,
-      "name": "mosmetro-android",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 83,
-      "name": "python-trio",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 84,
-      "name": "secs-dev",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 85,
-      "name": "doukutsurandamu",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 86,
-      "name": "dvurechensky-tools",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 87,
-      "name": "t8rin-exp",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 88,
-      "name": "tbep-tech",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 89,
-      "name": "rimuru-dev",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 90,
-      "name": "dipsomaniac",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 91,
-      "name": "wljsteam",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 92,
-      "name": "ctlab",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 93,
+      "rank": 45,
       "name": "atls",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 94,
-      "name": "webxdc",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 95,
+      "rank": 46,
       "name": "telegram-bot-faq",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 96,
-      "name": "epicmorgarchive",
+      "rank": 47,
+      "name": "libgme",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 97,
+      "rank": 48,
+      "name": "httpsoft",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 49,
+      "name": "digital-sgn",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 50,
+      "name": "archlinux",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 51,
       "name": "pion",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 98,
+      "rank": 52,
+      "name": "chatmail",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 53,
+      "name": "tamparuby",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 54,
       "name": "thedragoncode",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 99,
+      "rank": 55,
+      "name": "arrowboxco",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 56,
+      "name": "penatedb",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 57,
+      "name": "stbsharp",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 58,
+      "name": "espeak-ng",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 59,
+      "name": "ingvarconsulting",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 60,
+      "name": "listenbox",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 61,
+      "name": "formallanguageconstrainedpathquerying",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 62,
+      "name": "stouts",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 63,
+      "name": "secure-remote-password",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 64,
+      "name": "t8rin-help",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 65,
+      "name": "rehlds",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 66,
+      "name": "emu-russia",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 67,
+      "name": "mosmetro-android",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 68,
+      "name": "kast-lang",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 69,
+      "name": "idleboxed",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 70,
+      "name": "it-za-edu",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 71,
+      "name": "bimopengroup",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 72,
+      "name": "laravelrus",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 73,
+      "name": "tbep-tech",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 74,
+      "name": "hapticx",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 75,
+      "name": "atls-academy",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 76,
+      "name": "orchidsoftware",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 77,
+      "name": "bdwgc",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 78,
+      "name": "spaces-dev",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 79,
+      "name": "antigenomics",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 80,
+      "name": "thedrhax-dockerfiles",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 81,
+      "name": "wohlsoft",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 82,
+      "name": "rhvoice",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 83,
+      "name": "frkn-dev",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 84,
+      "name": "laravel-lang",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 85,
+      "name": "vityaman-edu",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 86,
       "name": "fsprojects",
       "members": 1,
       "impact": "Normal"
     },
     {
+      "rank": 87,
+      "name": "rucorp",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 88,
+      "name": "python-trio",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 89,
+      "name": "truckerpathteam",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 90,
+      "name": "sanecmp",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 91,
+      "name": "laraberries",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 92,
+      "name": "dvurechensky-test-tasks",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 93,
+      "name": "librekeys",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 94,
+      "name": "php",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 95,
+      "name": "epochcrysis",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 96,
+      "name": "hyoo-ru",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 97,
+      "name": "sparselinearalgebra",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 98,
+      "name": "djlint",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 99,
+      "name": "fyroxengine",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
       "rank": 100,
-      "name": "code-beatles",
+      "name": "rust-qt",
       "members": 1,
       "impact": "Normal"
     }
