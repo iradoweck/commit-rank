@@ -1,8 +1,8 @@
 {
   "country": "Republic of Korea",
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-25",
   "min_followers_required": 148,
-  "total_users": 115771,
+  "total_users": 115912,
   "definition_checksum": "221f363365038a5a61d46615cfcc77b7ef4926aa73964195ba5482b89fbf73a7",
   "users": [
     {
@@ -10,9 +10,9 @@
       "name": "YeonGyu-Kim",
       "login": "code-yeongyu",
       "avatar_url": "https://avatars.githubusercontent.com/u/11153873?u=568c08de254b942a8ec466fcba17f2a02cb68802\u0026v=4",
-      "contributions": 80406,
-      "commits": 72649,
-      "prs": 2468,
+      "contributions": 87193,
+      "commits": 77663,
+      "prs": 2488,
       "company": "@jungvengers",
       "organizations": [
         "jungvengers",
@@ -24,20 +24,33 @@
       "name": "JUN",
       "login": "lidge-jun",
       "avatar_url": "https://avatars.githubusercontent.com/u/243035832?u=203b26a91b68a5be02c9e34f38389c852bb4e998\u0026v=4",
-      "contributions": 42436,
-      "commits": 30582,
-      "prs": 8960,
+      "contributions": 45677,
+      "commits": 33027,
+      "prs": 9552,
       "company": "Korea University",
       "organizations": []
     },
     {
       "rank": 3,
+      "name": "Grab",
+      "login": "yansfil",
+      "avatar_url": "https://avatars.githubusercontent.com/u/14955500?u=9adfd3d55f65d6ab4111afe56e635d8019914470\u0026v=4",
+      "contributions": 33967,
+      "commits": 30267,
+      "prs": 3109,
+      "company": "@team-attention",
+      "organizations": [
+        "team-attention"
+      ]
+    },
+    {
+      "rank": 4,
       "name": "hahwul",
       "login": "hahwul",
       "avatar_url": "https://avatars.githubusercontent.com/u/13212227?u=e4ca40c1aa41990f72475bebee84c860b631a30c\u0026v=4",
-      "contributions": 31277,
-      "commits": 19482,
-      "prs": 7873,
+      "contributions": 33688,
+      "commits": 21332,
+      "prs": 8438,
       "company": "@kemalcr",
       "organizations": [
         "kemalcr",
@@ -47,26 +60,24 @@
       ]
     },
     {
-      "rank": 4,
-      "name": "Grab",
-      "login": "yansfil",
-      "avatar_url": "https://avatars.githubusercontent.com/u/14955500?u=9adfd3d55f65d6ab4111afe56e635d8019914470\u0026v=4",
-      "contributions": 30527,
-      "commits": 27149,
-      "prs": 2829,
-      "company": "@team-attention",
-      "organizations": [
-        "team-attention"
-      ]
+      "rank": 5,
+      "name": "Bellman",
+      "login": "Yeachan-Heo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/54757707?u=a7b1fed0840f822ae7d8bdd202da57121d737eaa\u0026v=4",
+      "contributions": 32943,
+      "commits": 17831,
+      "prs": 9219,
+      "company": "@Layoff-Labs",
+      "organizations": []
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Seohyun Lee",
       "login": "seo-rii",
       "avatar_url": "https://avatars.githubusercontent.com/u/48939845?u=d6d21a226df832ed466b1c33670f2d7f8543a305\u0026v=4",
-      "contributions": 29663,
-      "commits": 24333,
-      "prs": 4117,
+      "contributions": 30397,
+      "commits": 24895,
+      "prs": 4282,
       "company": "KAIST",
       "organizations": [
         "HancomAC",
@@ -76,35 +87,13 @@
       ]
     },
     {
-      "rank": 6,
-      "name": "Bellman",
-      "login": "Yeachan-Heo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/54757707?u=a7b1fed0840f822ae7d8bdd202da57121d737eaa\u0026v=4",
-      "contributions": 29633,
-      "commits": 15234,
-      "prs": 8732,
-      "company": "@Layoff-Labs",
-      "organizations": []
-    },
-    {
       "rank": 7,
-      "name": "Sunghyouk Bae",
-      "login": "debop",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1469381?u=1fd2c5cd1afc2b66fb1c249fd63f5711fd48f389\u0026v=4",
-      "contributions": 27414,
-      "commits": 15947,
-      "prs": 6353,
-      "company": "Bluetape4k",
-      "organizations": []
-    },
-    {
-      "rank": 8,
       "name": "jinho park",
       "login": "easylogic",
       "avatar_url": "https://avatars.githubusercontent.com/u/591983?v=4",
-      "contributions": 26285,
-      "commits": 17908,
-      "prs": 3043,
+      "contributions": 28551,
+      "commits": 18589,
+      "prs": 3801,
       "company": "@summernote @easylogic @elf-framework",
       "organizations": [
         "summernote",
@@ -112,13 +101,24 @@
       ]
     },
     {
+      "rank": 8,
+      "name": "Sunghyouk Bae",
+      "login": "debop",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1469381?u=1fd2c5cd1afc2b66fb1c249fd63f5711fd48f389\u0026v=4",
+      "contributions": 27560,
+      "commits": 16057,
+      "prs": 6375,
+      "company": "Bluetape4k",
+      "organizations": []
+    },
+    {
       "rank": 9,
       "name": "Jeongho Nam",
       "login": "samchon",
       "avatar_url": "https://avatars.githubusercontent.com/u/13158709?u=5ad79e103c4092b51e3891677dadbb32e614e46a\u0026v=4",
-      "contributions": 22731,
-      "commits": 12724,
-      "prs": 3280,
+      "contributions": 26736,
+      "commits": 13612,
+      "prs": 3338,
       "company": "Wrtn Technologies",
       "organizations": [
         "wrtnlabs"
@@ -126,12 +126,23 @@
     },
     {
       "rank": 10,
+      "name": "ZeroDi",
+      "login": "0disoft",
+      "avatar_url": "https://avatars.githubusercontent.com/u/100320863?u=b0cbb77eb98d47dbf95c9ac5ed55a55c4babbe60\u0026v=4",
+      "contributions": 20588,
+      "commits": 19953,
+      "prs": 250,
+      "company": "8ailors dev team",
+      "organizations": []
+    },
+    {
+      "rank": 11,
       "name": "Hong Minhee (洪 民憙)",
       "login": "dahlia",
       "avatar_url": "https://avatars.githubusercontent.com/u/12431?u=ee440c3f5287565bb8ef5766c84e291d51808f74\u0026v=4",
-      "contributions": 19453,
-      "commits": 16412,
-      "prs": 1055,
+      "contributions": 19502,
+      "commits": 16463,
+      "prs": 1062,
       "company": "@fedify-dev",
       "organizations": [
         "sass",
@@ -142,46 +153,50 @@
       ]
     },
     {
-      "rank": 11,
-      "name": "ZeroDi",
-      "login": "0disoft",
-      "avatar_url": "https://avatars.githubusercontent.com/u/100320863?u=b0cbb77eb98d47dbf95c9ac5ed55a55c4babbe60\u0026v=4",
-      "contributions": 18436,
-      "commits": 17816,
-      "prs": 244,
-      "company": "8ailors dev team",
-      "organizations": []
-    },
-    {
       "rank": 12,
-      "name": "hkjang",
-      "login": "hkjang",
-      "avatar_url": "https://avatars.githubusercontent.com/u/3069493?u=fa306f6637231b3c428948caa70253a4bf1a6e7c\u0026v=4",
-      "contributions": 17001,
-      "commits": 15181,
-      "prs": 1785,
-      "company": "Korea Credit Bureau",
-      "organizations": []
-    },
-    {
-      "rank": 13,
       "name": "Hako",
       "login": "devswha",
       "avatar_url": "https://avatars.githubusercontent.com/u/25837994?u=67316ed7691d5083d4a47f7b0eae6e36366693f6\u0026v=4",
-      "contributions": 16101,
-      "commits": 9040,
-      "prs": 5304,
+      "contributions": 17774,
+      "commits": 9871,
+      "prs": 6140,
       "company": "-",
       "organizations": []
     },
     {
+      "rank": 13,
+      "name": "hkjang",
+      "login": "hkjang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3069493?u=fa306f6637231b3c428948caa70253a4bf1a6e7c\u0026v=4",
+      "contributions": 16827,
+      "commits": 15017,
+      "prs": 1786,
+      "company": "Korea Credit Bureau",
+      "organizations": []
+    },
+    {
       "rank": 14,
+      "name": "Donny/강동윤",
+      "login": "kdy1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/29931815?u=2d5d37e8b4bc2794d3c75b9a5b95249a9e9b9c4f\u0026v=4",
+      "contributions": 16466,
+      "commits": 5601,
+      "prs": 5807,
+      "company": "@e2e-inc",
+      "organizations": [
+        "nodejs",
+        "swc-project",
+        "dudykr"
+      ]
+    },
+    {
+      "rank": 15,
       "name": "Jeong, YunWon",
       "login": "youknowone",
       "avatar_url": "https://avatars.githubusercontent.com/u/69878?v=4",
-      "contributions": 16006,
-      "commits": 9487,
-      "prs": 4052,
+      "contributions": 16434,
+      "commits": 9650,
+      "prs": 4224,
       "company": "youknowone.org",
       "organizations": [
         "xchataqua",
@@ -191,28 +206,40 @@
       ]
     },
     {
-      "rank": 15,
-      "name": "Donny/강동윤",
-      "login": "kdy1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/29931815?u=2d5d37e8b4bc2794d3c75b9a5b95249a9e9b9c4f\u0026v=4",
-      "contributions": 15445,
-      "commits": 4966,
-      "prs": 5494,
-      "company": "@e2e-inc",
+      "rank": 16,
+      "name": "Jiun Bae(June)",
+      "login": "jiunbae",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7712538?u=817129109d69d3d0439451160b0fc8cbf73574e6\u0026v=4",
+      "contributions": 14182,
+      "commits": 11688,
+      "prs": 2408,
+      "company": "@rtzr",
       "organizations": [
-        "nodejs",
-        "swc-project",
-        "dudykr"
+        "HYU-ICEWALL",
+        "memento7",
+        "rtzr",
+        "Open330"
       ]
     },
     {
-      "rank": 16,
+      "rank": 17,
+      "name": "Leeo",
+      "login": "M1zz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12761948?u=28db74fbcc41212592a4bb00f993aaf14444ca5b\u0026v=4",
+      "contributions": 14127,
+      "commits": 13866,
+      "prs": 174,
+      "company": "Developer Academy",
+      "organizations": []
+    },
+    {
+      "rank": 18,
       "name": "Jeon Suyeol",
       "login": "devxoul",
       "avatar_url": "https://avatars.githubusercontent.com/u/931655?u=171dfcfb08fa97c627edfdb3a10be372fda5af37\u0026v=4",
-      "contributions": 13746,
-      "commits": 10942,
-      "prs": 2645,
+      "contributions": 13847,
+      "commits": 11028,
+      "prs": 2664,
       "company": "@indentcorp",
       "organizations": [
         "SwiftKorea",
@@ -223,45 +250,29 @@
       ]
     },
     {
-      "rank": 17,
-      "name": "Jiun Bae (June)",
-      "login": "jiunbae",
-      "avatar_url": "https://avatars.githubusercontent.com/u/7712538?u=817129109d69d3d0439451160b0fc8cbf73574e6\u0026v=4",
-      "contributions": 13248,
-      "commits": 10903,
-      "prs": 2259,
-      "company": "@rtzr",
-      "organizations": [
-        "HYU-ICEWALL",
-        "memento7",
-        "rtzr",
-        "Open330"
-      ]
-    },
-    {
-      "rank": 18,
-      "name": "Yonghye Kwon",
-      "login": "developer0hye",
-      "avatar_url": "https://avatars.githubusercontent.com/u/35001605?u=f1cc3d4c3e00ca2efc26a6522482b5710fc50e8f\u0026v=4",
-      "contributions": 12942,
-      "commits": 8754,
-      "prs": 2619,
-      "company": "MarkAny",
-      "organizations": []
-    },
-    {
       "rank": 19,
-      "name": "Leeo",
-      "login": "M1zz",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12761948?u=28db74fbcc41212592a4bb00f993aaf14444ca5b\u0026v=4",
-      "contributions": 12598,
-      "commits": 12402,
-      "prs": 98,
-      "company": "Developer Academy",
+      "name": "woojubb",
+      "login": "woojubb",
+      "avatar_url": "https://avatars.githubusercontent.com/u/180821?u=a43bb544d847a7eb14cc60bfd5da2acc0c9c5929\u0026v=4",
+      "contributions": 13120,
+      "commits": 7503,
+      "prs": 4450,
+      "company": "-",
       "organizations": []
     },
     {
       "rank": 20,
+      "name": "Yonghye Kwon",
+      "login": "developer0hye",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35001605?u=f1cc3d4c3e00ca2efc26a6522482b5710fc50e8f\u0026v=4",
+      "contributions": 12988,
+      "commits": 8781,
+      "prs": 2630,
+      "company": "MarkAny",
+      "organizations": []
+    },
+    {
+      "rank": 21,
       "name": "Junghwan",
       "login": "shaun0927",
       "avatar_url": "https://avatars.githubusercontent.com/u/70629228?u=0abc03d4e3f902de9290c9723c82389752a356bf\u0026v=4",
@@ -272,24 +283,28 @@
       "organizations": []
     },
     {
-      "rank": 21,
-      "name": "woojubb",
-      "login": "woojubb",
-      "avatar_url": "https://avatars.githubusercontent.com/u/180821?u=a43bb544d847a7eb14cc60bfd5da2acc0c9c5929\u0026v=4",
-      "contributions": 12291,
-      "commits": 7077,
-      "prs": 4151,
-      "company": "-",
-      "organizations": []
+      "rank": 22,
+      "name": "Junho Yeo",
+      "login": "junhoyeo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/32605822?u=f63222cdf710808410d58019874c5b9e37ef25a4\u0026v=4",
+      "contributions": 11554,
+      "commits": 9587,
+      "prs": 1292,
+      "company": "@dimigo-din",
+      "organizations": [
+        "dimigo-din",
+        "grida-research",
+        "0xinevitable"
+      ]
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "scarf",
       "login": "scarf005",
       "avatar_url": "https://avatars.githubusercontent.com/u/54838975?u=072d3c7faa423d3b5caed84359d35fa29574412b\u0026v=4",
-      "contributions": 10435,
-      "commits": 8917,
-      "prs": 856,
+      "contributions": 10430,
+      "commits": 8926,
+      "prs": 849,
       "company": "@quotabook",
       "organizations": [
         "cataclysmbn",
@@ -297,13 +312,24 @@
       ]
     },
     {
-      "rank": 23,
+      "rank": 24,
+      "name": "Jeong Min Oh",
+      "login": "owjs3901",
+      "avatar_url": "https://avatars.githubusercontent.com/u/12480623?u=4bb6564280d6a0692951ac348301e983570a2df8\u0026v=4",
+      "contributions": 10398,
+      "commits": 8276,
+      "prs": 1963,
+      "company": "Devfive",
+      "organizations": []
+    },
+    {
+      "rank": 25,
       "name": "Dreamwalker",
       "login": "JAICHANGPARK",
       "avatar_url": "https://avatars.githubusercontent.com/u/19484515?u=0ec7b31ff9129826cccc5cd971887a9dd0e0a538\u0026v=4",
-      "contributions": 10128,
-      "commits": 10017,
-      "prs": 35,
+      "contributions": 10151,
+      "commits": 10040,
+      "prs": 36,
       "company": "@golangkorea",
       "organizations": [
         "golangkorea",
@@ -314,13 +340,13 @@
       ]
     },
     {
-      "rank": 24,
+      "rank": 26,
       "name": "Kim Tae Eun",
       "login": "snowykte0426",
       "avatar_url": "https://avatars.githubusercontent.com/u/140694064?u=efcf2acbd3e725dfe0a0d9922ed1d22e01daec1f\u0026v=4",
-      "contributions": 9603,
-      "commits": 7691,
-      "prs": 826,
+      "contributions": 9315,
+      "commits": 7367,
+      "prs": 828,
       "company": "@InnoAscend",
       "organizations": [
         "themoment-team",
@@ -331,24 +357,24 @@
       ]
     },
     {
-      "rank": 25,
-      "name": "Jeong Min Oh",
-      "login": "owjs3901",
-      "avatar_url": "https://avatars.githubusercontent.com/u/12480623?u=4bb6564280d6a0692951ac348301e983570a2df8\u0026v=4",
-      "contributions": 8995,
-      "commits": 7212,
-      "prs": 1638,
-      "company": "Devfive",
+      "rank": 27,
+      "name": "JongHak Seo",
+      "login": "Jonghakseo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/53500778?u=82aa128ba88e4a3b3373aeab6c2ebaff2da33c6c\u0026v=4",
+      "contributions": 9012,
+      "commits": 8817,
+      "prs": 153,
+      "company": "Creatrip",
       "organizations": []
     },
     {
-      "rank": 26,
+      "rank": 28,
       "name": "Jungyoul Yu",
       "login": "nalbam",
       "avatar_url": "https://avatars.githubusercontent.com/u/235465?u=900a64a490951b7e599db0f26be52b0df7ce8f8d\u0026v=4",
-      "contributions": 8595,
-      "commits": 7068,
-      "prs": 1461,
+      "contributions": 8596,
+      "commits": 7063,
+      "prs": 1467,
       "company": "@awskrug",
       "organizations": [
         "awskrug",
@@ -356,13 +382,26 @@
       ]
     },
     {
-      "rank": 27,
+      "rank": 29,
+      "name": "Jeongkyu Shin",
+      "login": "inureyes",
+      "avatar_url": "https://avatars.githubusercontent.com/u/949915?v=4",
+      "contributions": 8433,
+      "commits": 3661,
+      "prs": 2572,
+      "company": "@lablup @Needlworks",
+      "organizations": [
+        "Needlworks"
+      ]
+    },
+    {
+      "rank": 30,
       "name": "Chris Ohk",
       "login": "utilForever",
       "avatar_url": "https://avatars.githubusercontent.com/u/5622661?u=0c60cc4fa04c0caa9a8060f8f0ba6263cdaec1f7\u0026v=4",
-      "contributions": 8035,
-      "commits": 5789,
-      "prs": 788,
+      "contributions": 8048,
+      "commits": 5793,
+      "prs": 786,
       "company": "@DIDEN-Robotics",
       "organizations": [
         "EpicGames",
@@ -373,26 +412,24 @@
       ]
     },
     {
-      "rank": 28,
-      "name": "Jeongkyu Shin",
-      "login": "inureyes",
-      "avatar_url": "https://avatars.githubusercontent.com/u/949915?v=4",
-      "contributions": 7996,
-      "commits": 3525,
-      "prs": 2422,
-      "company": "@lablup @Needlworks",
-      "organizations": [
-        "Needlworks"
-      ]
+      "rank": 31,
+      "name": "딴짓하는 류주임",
+      "login": "chrisryugj",
+      "avatar_url": "https://avatars.githubusercontent.com/u/212630997?u=eeb53fa9531c2a888dbe3aa26b8ac1d5b56b92ad\u0026v=4",
+      "contributions": 7932,
+      "commits": 7616,
+      "prs": 213,
+      "company": "광진구청",
+      "organizations": []
     },
     {
-      "rank": 29,
+      "rank": 32,
       "name": "ChanYub Park",
       "login": "mrchypark",
       "avatar_url": "https://avatars.githubusercontent.com/u/6179259?u=c550e5b88559b198d151ec316a07ba0d6c8758e9\u0026v=4",
-      "contributions": 7368,
-      "commits": 5287,
-      "prs": 1294,
+      "contributions": 7827,
+      "commits": 5549,
+      "prs": 1477,
       "company": "@forkonlp",
       "organizations": [
         "forkonlp",
@@ -400,23 +437,23 @@
       ]
     },
     {
-      "rank": 30,
+      "rank": 33,
       "name": "Jooy",
       "login": "jooy2",
       "avatar_url": "https://avatars.githubusercontent.com/u/48266008?u=77ea1ec61ea3758b391003fa92c68e84d9d2505f\u0026v=4",
-      "contributions": 7251,
-      "commits": 7231,
-      "prs": 3,
+      "contributions": 7430,
+      "commits": 7411,
+      "prs": 2,
       "company": "-",
       "organizations": []
     },
     {
-      "rank": 31,
+      "rank": 34,
       "name": "Sungjun Lee",
       "login": "occidere",
       "avatar_url": "https://avatars.githubusercontent.com/u/20942871?u=d18714ae47ecbc06d4c2917ffd23ae2718aa13d5\u0026v=4",
-      "contributions": 7204,
-      "commits": 7200,
+      "contributions": 7223,
+      "commits": 7219,
       "prs": 1,
       "company": "@NAVER",
       "organizations": [
@@ -428,51 +465,39 @@
       ]
     },
     {
-      "rank": 32,
+      "rank": 35,
       "name": "Yun",
       "login": "HaD0Yun",
       "avatar_url": "https://avatars.githubusercontent.com/u/102889891?u=a4086f56613c8201c010901f1b462fb82a0555fe\u0026v=4",
       "contributions": 7165,
-      "commits": 5384,
-      "prs": 1081,
+      "commits": 5377,
+      "prs": 1090,
       "company": "-",
       "organizations": []
     },
     {
-      "rank": 33,
-      "name": "Junho Yeo",
-      "login": "junhoyeo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/32605822?u=f63222cdf710808410d58019874c5b9e37ef25a4\u0026v=4",
-      "contributions": 6970,
-      "commits": 5400,
-      "prs": 951,
-      "company": "@dimigo-din",
+      "rank": 36,
+      "name": "Jeffrey (Dongkyu) Kim",
+      "login": "vkehfdl1",
+      "avatar_url": "https://avatars.githubusercontent.com/u/28955029?u=7655fbd962dba4fb82803c1fb51037a41ed51d46\u0026v=4",
+      "contributions": 7091,
+      "commits": 4175,
+      "prs": 1721,
+      "company": "NomaDamas",
       "organizations": [
-        "dimigo-din",
-        "grida-research",
-        "0xinevitable"
+        "Whew-AI-Inc",
+        "NomaDamas"
       ]
     },
     {
-      "rank": 34,
-      "name": "딴짓하는 류주임",
-      "login": "chrisryugj",
-      "avatar_url": "https://avatars.githubusercontent.com/u/212630997?u=eeb53fa9531c2a888dbe3aa26b8ac1d5b56b92ad\u0026v=4",
-      "contributions": 6961,
-      "commits": 6670,
-      "prs": 193,
-      "company": "광진구청",
-      "organizations": []
-    },
-    {
-      "rank": 35,
+      "rank": 37,
       "name": "Justn",
       "login": "justn-hyeok",
       "avatar_url": "https://avatars.githubusercontent.com/u/164326325?u=e8cc23a28d3419f6bacd8820555f0470db3b01e8\u0026v=4",
-      "contributions": 6883,
-      "commits": 4995,
-      "prs": 1011,
-      "company": "Busan Software Meister Highschool",
+      "contributions": 6991,
+      "commits": 5099,
+      "prs": 1020,
+      "company": "@Wondermove-inc",
       "organizations": [
         "Bamdoliro",
         "ODYSSEY-BSSM",
@@ -482,26 +507,50 @@
       ]
     },
     {
-      "rank": 36,
-      "name": "Jeffrey (Dongkyu) Kim",
-      "login": "vkehfdl1",
-      "avatar_url": "https://avatars.githubusercontent.com/u/28955029?u=7655fbd962dba4fb82803c1fb51037a41ed51d46\u0026v=4",
-      "contributions": 6879,
-      "commits": 4045,
-      "prs": 1648,
-      "company": "NomaDamas",
+      "rank": 38,
+      "name": "Sanghyuk Jung",
+      "login": "benelog",
+      "avatar_url": "https://avatars.githubusercontent.com/u/910151?u=82f4436e3472262310139e95ea008a16a0c490ff\u0026v=4",
+      "contributions": 6948,
+      "commits": 5526,
+      "prs": 50,
+      "company": "Naver Corp.",
+      "organizations": []
+    },
+    {
+      "rank": 39,
+      "name": "Han Lee",
+      "login": "hahnlee",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16930958?u=8363467c03e027d7d39aeb1398cc1dc1216546ad\u0026v=4",
+      "contributions": 6929,
+      "commits": 3314,
+      "prs": 1459,
+      "company": "@peulda-official",
       "organizations": [
-        "Whew-AI-Inc",
-        "NomaDamas"
+        "peulda-official"
       ]
     },
     {
-      "rank": 37,
+      "rank": 40,
+      "name": "Wanseob Lim",
+      "login": "wanseob",
+      "avatar_url": "https://avatars.githubusercontent.com/u/8542397?u=d6baa7e3c27a0d9229bee67ee57d79d960623724\u0026v=4",
+      "contributions": 6775,
+      "commits": 6770,
+      "prs": 0,
+      "company": "@zkopru-network",
+      "organizations": [
+        "zkopru-network",
+        "ggui-ai"
+      ]
+    },
+    {
+      "rank": 41,
       "name": "Park Hee Chan",
       "login": "channprj",
       "avatar_url": "https://avatars.githubusercontent.com/u/1831308?u=f5bb106b1f337589ff383f48a61e87509ece43ed\u0026v=4",
-      "contributions": 6750,
-      "commits": 6615,
+      "contributions": 6736,
+      "commits": 6594,
       "prs": 12,
       "company": "@chann",
       "organizations": [
@@ -511,108 +560,12 @@
       ]
     },
     {
-      "rank": 38,
-      "name": "Wanseob Lim",
-      "login": "wanseob",
-      "avatar_url": "https://avatars.githubusercontent.com/u/8542397?u=d6baa7e3c27a0d9229bee67ee57d79d960623724\u0026v=4",
-      "contributions": 6726,
-      "commits": 6721,
-      "prs": 0,
-      "company": "@zkopru-network",
-      "organizations": [
-        "zkopru-network",
-        "ggui-ai"
-      ]
-    },
-    {
-      "rank": 39,
-      "name": "kokoa",
-      "login": "shinkeonkim",
-      "avatar_url": "https://avatars.githubusercontent.com/u/47373998?u=b5c9b704b53461b75bf0e25e4a2cfab7a30c0849\u0026v=4",
-      "contributions": 6342,
-      "commits": 5073,
-      "prs": 700,
-      "company": "Kookmin University",
-      "organizations": [
-        "kookmin-sw",
-        "kmu-shinkeonkim",
-        "likelion-kookmin",
-        "KMUCS-KPSC",
-        "algo-know-yeah"
-      ]
-    },
-    {
-      "rank": 40,
-      "name": "Han Lee",
-      "login": "hahnlee",
-      "avatar_url": "https://avatars.githubusercontent.com/u/16930958?u=8363467c03e027d7d39aeb1398cc1dc1216546ad\u0026v=4",
-      "contributions": 6322,
-      "commits": 3071,
-      "prs": 1225,
-      "company": "@peulda-official",
-      "organizations": [
-        "peulda-official"
-      ]
-    },
-    {
-      "rank": 41,
-      "name": "Sanghyuk Jung",
-      "login": "benelog",
-      "avatar_url": "https://avatars.githubusercontent.com/u/910151?u=82f4436e3472262310139e95ea008a16a0c490ff\u0026v=4",
-      "contributions": 6301,
-      "commits": 5124,
-      "prs": 41,
-      "company": "Naver Corp.",
-      "organizations": []
-    },
-    {
       "rank": 42,
-      "name": "Minseok Choi",
-      "login": "panda15963",
-      "avatar_url": "https://avatars.githubusercontent.com/u/45156127?u=a48d594ed99471965a9d57decf1513ae99b7e83b\u0026v=4",
-      "contributions": 6151,
-      "commits": 6079,
-      "prs": 69,
-      "company": "TWIN",
-      "organizations": [
-        "COAI-team"
-      ]
-    },
-    {
-      "rank": 43,
-      "name": "akillness38",
-      "login": "akillness",
-      "avatar_url": "https://avatars.githubusercontent.com/u/31362761?u=5744912a6e29eb27e62cedbccb20211ed9048994\u0026v=4",
-      "contributions": 6044,
-      "commits": 5197,
-      "prs": 751,
-      "company": "Hongik.univ",
-      "organizations": []
-    },
-    {
-      "rank": 44,
-      "name": "Jiwan SEO",
-      "login": "Xixn2",
-      "avatar_url": "https://avatars.githubusercontent.com/u/116987917?u=1d5bd14790ee777d5f17de2d033472f32a0973f9\u0026v=4",
-      "contributions": 5907,
-      "commits": 3389,
-      "prs": 1316,
-      "company": "광주소프트웨어마이스터고등학교 @efface-studio @hivits",
-      "organizations": [
-        "Team-MindWay",
-        "team-haribo",
-        "GApple-T",
-        "zzuniLabs",
-        "Impact-Signiel"
-      ]
-    },
-    {
-      "rank": 45,
       "name": "Kang Seonghoon",
       "login": "lifthrasiir",
       "avatar_url": "https://avatars.githubusercontent.com/u/323836?v=4",
-      "contributions": 5848,
-      "commits": 5756,
+      "contributions": 6627,
+      "commits": 6535,
       "prs": 43,
       "company": "@ltbl",
       "organizations": [
@@ -624,13 +577,84 @@
       ]
     },
     {
+      "rank": 43,
+      "name": "kokoa",
+      "login": "shinkeonkim",
+      "avatar_url": "https://avatars.githubusercontent.com/u/47373998?u=b5c9b704b53461b75bf0e25e4a2cfab7a30c0849\u0026v=4",
+      "contributions": 6344,
+      "commits": 5074,
+      "prs": 701,
+      "company": "Kookmin University",
+      "organizations": [
+        "kookmin-sw",
+        "kmu-shinkeonkim",
+        "likelion-kookmin",
+        "KMUCS-KPSC",
+        "algo-know-yeah"
+      ]
+    },
+    {
+      "rank": 44,
+      "name": "Minseok Choi",
+      "login": "panda15963",
+      "avatar_url": "https://avatars.githubusercontent.com/u/45156127?u=a48d594ed99471965a9d57decf1513ae99b7e83b\u0026v=4",
+      "contributions": 6234,
+      "commits": 6167,
+      "prs": 64,
+      "company": "TWIN",
+      "organizations": [
+        "COAI-team"
+      ]
+    },
+    {
+      "rank": 45,
+      "name": "akillness38",
+      "login": "akillness",
+      "avatar_url": "https://avatars.githubusercontent.com/u/31362761?u=5744912a6e29eb27e62cedbccb20211ed9048994\u0026v=4",
+      "contributions": 6095,
+      "commits": 5249,
+      "prs": 751,
+      "company": "Hongik.univ",
+      "organizations": []
+    },
+    {
       "rank": 46,
+      "name": "Kyoungsu Park",
+      "login": "kyopark2014",
+      "avatar_url": "https://avatars.githubusercontent.com/u/52392004?v=4",
+      "contributions": 5932,
+      "commits": 5861,
+      "prs": 2,
+      "company": "AWS",
+      "organizations": [
+        "aws-samples"
+      ]
+    },
+    {
+      "rank": 47,
+      "name": "Jiwan SEO",
+      "login": "Xixn2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/116987917?u=1d5bd14790ee777d5f17de2d033472f32a0973f9\u0026v=4",
+      "contributions": 5919,
+      "commits": 3389,
+      "prs": 1322,
+      "company": "광주소프트웨어마이스터고등학교 @efface-studio @hivits",
+      "organizations": [
+        "Team-MindWay",
+        "team-haribo",
+        "GApple-T",
+        "zzuniLabs",
+        "Impact-Signiel"
+      ]
+    },
+    {
+      "rank": 48,
       "name": "Youngteac Hong",
       "login": "hackerwins",
       "avatar_url": "https://avatars.githubusercontent.com/u/2059311?u=25cb49e2c21f84bfcd6e9f6aa44d979e967ba8a9\u0026v=4",
-      "contributions": 5696,
-      "commits": 3804,
-      "prs": 1418,
+      "contributions": 5898,
+      "commits": 3932,
+      "prs": 1500,
       "company": "@summernote @yorkie-team @wafflebase",
       "organizations": [
         "summernote",
@@ -638,7 +662,7 @@
       ]
     },
     {
-      "rank": 47,
+      "rank": 49,
       "name": "Wajahat Ali Mir",
       "login": "wajahat-ali-mir-dev",
       "avatar_url": "https://avatars.githubusercontent.com/u/156110102?u=c407c0684339b08ac2d9c5bc14cd4bc8658c1ec6\u0026v=4",
@@ -649,37 +673,24 @@
       "organizations": []
     },
     {
-      "rank": 48,
+      "rank": 50,
       "name": "JSL107",
       "login": "JSL107",
       "avatar_url": "https://avatars.githubusercontent.com/u/95362504?u=2bb72a2e1d9bf93a5c0c9f1139c184dc64852fdf\u0026v=4",
-      "contributions": 5451,
-      "commits": 3344,
-      "prs": 1438,
+      "contributions": 5513,
+      "commits": 3360,
+      "prs": 1484,
       "company": "-",
       "organizations": []
     },
     {
-      "rank": 49,
-      "name": "Kyoungsu Park",
-      "login": "kyopark2014",
-      "avatar_url": "https://avatars.githubusercontent.com/u/52392004?v=4",
-      "contributions": 5350,
-      "commits": 5281,
-      "prs": 2,
-      "company": "AWS",
-      "organizations": [
-        "aws-samples"
-      ]
-    },
-    {
-      "rank": 50,
+      "rank": 51,
       "name": "송재욱",
       "login": "zaewc",
       "avatar_url": "https://avatars.githubusercontent.com/u/123460320?u=4206e7f299af1393961d1d21ae4dc139af053a49\u0026v=4",
-      "contributions": 5296,
-      "commits": 3406,
-      "prs": 1349,
+      "contributions": 5358,
+      "commits": 3429,
+      "prs": 1371,
       "company": "@Team-Ampersand",
       "organizations": [
         "Team-Ampersand",
@@ -690,264 +701,24 @@
       ]
     },
     {
-      "rank": 51,
-      "name": "RanolP",
-      "login": "RanolP",
-      "avatar_url": "https://avatars.githubusercontent.com/u/16236317?u=ef752b7591bee2272c33cb297df5ed9e310ec04e\u0026v=4",
-      "contributions": 4971,
-      "commits": 4342,
-      "prs": 443,
-      "company": "Laftel",
-      "organizations": [
-        "DevCrafters",
-        "DlinkLang",
-        "devroom-org",
-        "GeubsikLang",
-        "oAuth-Buttons"
-      ]
-    },
-    {
       "rank": 52,
       "name": "Seokhyeon Kim",
       "login": "brody-0125",
       "avatar_url": "https://avatars.githubusercontent.com/u/67903919?u=1d76eace1f401497aac71b14424850faa1ee5899\u0026v=4",
-      "contributions": 4886,
-      "commits": 4438,
-      "prs": 294,
+      "contributions": 5208,
+      "commits": 4635,
+      "prs": 349,
       "company": "Christian | Software Engineer | Community Organizer | Author",
       "organizations": []
     },
     {
       "rank": 53,
-      "name": "yceffort",
-      "login": "yceffort",
-      "avatar_url": "https://avatars.githubusercontent.com/u/39641309?u=26f9cf8c6dbe2f4231ffeab05678aaa85ba3e54d\u0026v=4",
-      "contributions": 4843,
-      "commits": 4164,
-      "prs": 308,
-      "company": "?????",
-      "organizations": []
-    },
-    {
-      "rank": 54,
-      "name": "Hyukjin Kwon",
-      "login": "HyukjinKwon",
-      "avatar_url": "https://avatars.githubusercontent.com/u/6477701?u=5e9b64518d60397dd02b4db8ce77920bf2464dba\u0026v=4",
-      "contributions": 4820,
-      "commits": 1558,
-      "prs": 1124,
-      "company": "@Apache @Databricks",
-      "organizations": [
-        "apache",
-        "databricks",
-        "cloudpipe",
-        "conda-forge",
-        "spark-korea"
-      ]
-    },
-    {
-      "rank": 55,
-      "name": "Ashal aka JOKER",
-      "login": "ahastudio",
-      "avatar_url": "https://avatars.githubusercontent.com/u/36392?u=e3ee8b17c9fb9d38dc336b96e80898b1db0b4dfd\u0026v=4",
-      "contributions": 4635,
-      "commits": 4436,
-      "prs": 192,
-      "company": "@rubykr",
-      "organizations": [
-        "rubykr",
-        "dal-lab",
-        "dataitgirls3",
-        "god-of-coding-com"
-      ]
-    },
-    {
-      "rank": 56,
-      "name": "Dongsu Jang",
-      "login": "iolo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/77693?v=4",
-      "contributions": 4607,
-      "commits": 4540,
-      "prs": 5,
-      "company": "SooSooTech Corp.",
-      "organizations": []
-    },
-    {
-      "rank": 57,
-      "name": "\u003chmmhmmhm/\u003e",
-      "login": "hmmhmmhm",
-      "avatar_url": "https://avatars.githubusercontent.com/u/38493722?u=3e2a963ca0773ac13d390447c7dd655410aea6fe\u0026v=4",
-      "contributions": 4539,
-      "commits": 3880,
-      "prs": 547,
-      "company": "@neosapience",
-      "organizations": [
-        "neosapience"
-      ]
-    },
-    {
-      "rank": 58,
-      "name": "Wooseong Kim",
-      "login": "innocarpe",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2222333?u=7ab7a3cdc314be11e176781914eac81f0e0f9f5a\u0026v=4",
-      "contributions": 4405,
-      "commits": 2477,
-      "prs": 1867,
-      "company": "@Yooii-Studios",
-      "organizations": [
-        "Yooii-Studios"
-      ]
-    },
-    {
-      "rank": 59,
-      "name": "zereight",
-      "login": "zereight",
-      "avatar_url": "https://avatars.githubusercontent.com/u/42544600?u=a1b1bb9257f97e5087613ced32b72bd28be4ad48\u0026v=4",
-      "contributions": 4356,
-      "commits": 2964,
-      "prs": 1073,
-      "company": "@chattermproject2019",
-      "organizations": [
-        "chattermproject2019"
-      ]
-    },
-    {
-      "rank": 60,
-      "name": "Q00",
-      "login": "Q00",
-      "avatar_url": "https://avatars.githubusercontent.com/u/31264094?u=52ab710b6502dec7ed0093a031b71d10ae43143e\u0026v=4",
-      "contributions": 4299,
-      "commits": 2397,
-      "prs": 1066,
-      "company": "Stealth",
-      "organizations": [
-        "golangkorea",
-        "Flatgarden",
-        "no-de-lab",
-        "Glitch-Jar"
-      ]
-    },
-    {
-      "rank": 61,
-      "name": "Lee Dogeon",
-      "login": "moreal",
-      "avatar_url": "https://avatars.githubusercontent.com/u/26626194?u=a2562acc54f54efa2ba93200b57d38da8922718b\u0026v=4",
-      "contributions": 4242,
-      "commits": 3865,
-      "prs": 238,
-      "company": "-",
-      "organizations": []
-    },
-    {
-      "rank": 62,
-      "name": "MJ Studio",
-      "login": "mym0404",
-      "avatar_url": "https://avatars.githubusercontent.com/u/33388801?u=71e176d17ded023ce0d58576449cd40c8cad96ab\u0026v=4",
-      "contributions": 4232,
-      "commits": 3859,
-      "prs": 316,
-      "company": "@toss",
-      "organizations": [
-        "zizunz-android-master",
-        "Fundito",
-        "mj-studio-library",
-        "gist-friday-free",
-        "mj-studio-playground"
-      ]
-    },
-    {
-      "rank": 63,
-      "name": "Suchan An",
-      "login": "dobestan",
-      "avatar_url": "https://avatars.githubusercontent.com/u/4688315?u=003a3ff9e07cd8d0d5ac92770348ac218d8b3f17\u0026v=4",
-      "contributions": 4195,
-      "commits": 4136,
-      "prs": 59,
-      "company": "-",
-      "organizations": []
-    },
-    {
-      "rank": 64,
-      "name": "JI HUN LEE",
-      "login": "easyhooon",
-      "avatar_url": "https://avatars.githubusercontent.com/u/51016231?u=f0b900ff8568a21b8c37586d3eb8711b714323d9\u0026v=4",
-      "contributions": 4128,
-      "commits": 3108,
-      "prs": 703,
-      "company": "메디플러스솔루션",
-      "organizations": []
-    },
-    {
-      "rank": 65,
-      "name": "Jun Kim",
-      "login": "jundot",
-      "avatar_url": "https://avatars.githubusercontent.com/u/64250138?u=e95cca863622c88961c53f9b3fffe2d5982c8a6f\u0026v=4",
-      "contributions": 4100,
-      "commits": 2883,
-      "prs": 301,
-      "company": "🤗 Hugging Face",
-      "organizations": [
-        "huggingface"
-      ]
-    },
-    {
-      "rank": 66,
-      "name": "Jung Do Hyun",
-      "login": "serithemage",
-      "avatar_url": "https://avatars.githubusercontent.com/u/3435720?u=5f7fb126970ba194166177bdafb263064a98bfd2\u0026v=4",
-      "contributions": 4085,
-      "commits": 3495,
-      "prs": 220,
-      "company": "roboco.io",
-      "organizations": []
-    },
-    {
-      "rank": 67,
-      "name": "Soowon Jung",
-      "login": "onjsdnjs",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2585275?u=fb212e474b80d4613a11885427a54f4a037ec7d0\u0026v=4",
-      "contributions": 4017,
-      "commits": 3999,
-      "prs": 18,
-      "company": "developer",
-      "organizations": []
-    },
-    {
-      "rank": 68,
-      "name": "Minhyeok Park",
-      "login": "pmh-only",
-      "avatar_url": "https://avatars.githubusercontent.com/u/39158228?u=326fab28a66e217f4862f0b687e23edb08e2e5c0\u0026v=4",
-      "contributions": 3798,
-      "commits": 3678,
-      "prs": 34,
-      "company": "Samsung Electronics HQ. (Suwon)",
-      "organizations": [
-        "GBSWHS",
-        "KITRI-BoB10",
-        "cloudjam-foundation"
-      ]
-    },
-    {
-      "rank": 69,
-      "name": "sijun-yang",
-      "login": "YangSiJun528",
-      "avatar_url": "https://avatars.githubusercontent.com/u/80192911?u=9e14e6efc5a34fbff92bd7e686f349aac773397d\u0026v=4",
-      "contributions": 3773,
-      "commits": 2969,
-      "prs": 330,
-      "company": "@ab180",
-      "organizations": [
-        "themoment-team"
-      ]
-    },
-    {
-      "rank": 70,
       "name": "JongChan Choi (Rieul)",
       "login": "disjukr",
       "avatar_url": "https://avatars.githubusercontent.com/u/690661?u=915f2c67b52a28512216de8f0872809d141103d1\u0026v=4",
-      "contributions": 3764,
-      "commits": 3405,
-      "prs": 221,
+      "contributions": 5191,
+      "commits": 4828,
+      "prs": 225,
       "company": "@42dot",
       "organizations": [
         "swmaestro",
@@ -958,13 +729,105 @@
       ]
     },
     {
-      "rank": 71,
+      "rank": 54,
+      "name": "RanolP",
+      "login": "RanolP",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16236317?u=ef752b7591bee2272c33cb297df5ed9e310ec04e\u0026v=4",
+      "contributions": 5082,
+      "commits": 4412,
+      "prs": 473,
+      "company": "Laftel",
+      "organizations": [
+        "DevCrafters",
+        "DlinkLang",
+        "devroom-org",
+        "GeubsikLang",
+        "oAuth-Buttons"
+      ]
+    },
+    {
+      "rank": 55,
+      "name": "Theo(TaeHwan)",
+      "login": "taehwandev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2144231?u=c10fb5e21c90c1328fb053d8332fce5a20db7d88\u0026v=4",
+      "contributions": 5074,
+      "commits": 4834,
+      "prs": 224,
+      "company": "thdev",
+      "organizations": [
+        "DLUG",
+        "KeyFlow-me",
+        "getmoru"
+      ]
+    },
+    {
+      "rank": 56,
+      "name": "Hyukjin Kwon",
+      "login": "HyukjinKwon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6477701?u=5e9b64518d60397dd02b4db8ce77920bf2464dba\u0026v=4",
+      "contributions": 4820,
+      "commits": 1555,
+      "prs": 1127,
+      "company": "@Apache @Databricks",
+      "organizations": [
+        "apache",
+        "databricks",
+        "cloudpipe",
+        "conda-forge",
+        "spark-korea"
+      ]
+    },
+    {
+      "rank": 57,
+      "name": "PresentKim(김현재)",
+      "login": "PresentKim",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13284800?u=c9c52979161573160b5189c627ef87c3ee87e710\u0026v=4",
+      "contributions": 4792,
+      "commits": 4629,
+      "prs": 154,
+      "company": "Interior Carpenter \u0026 Remodeling Contractor",
+      "organizations": [
+        "if-Team",
+        "organization",
+        "presentkim-pm",
+        "mcbe-dev"
+      ]
+    },
+    {
+      "rank": 58,
+      "name": "Ashal aka JOKER",
+      "login": "ahastudio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36392?u=e3ee8b17c9fb9d38dc336b96e80898b1db0b4dfd\u0026v=4",
+      "contributions": 4726,
+      "commits": 4527,
+      "prs": 192,
+      "company": "@rubykr",
+      "organizations": [
+        "rubykr",
+        "dal-lab",
+        "dataitgirls3",
+        "god-of-coding-com"
+      ]
+    },
+    {
+      "rank": 59,
+      "name": "yceffort",
+      "login": "yceffort",
+      "avatar_url": "https://avatars.githubusercontent.com/u/39641309?u=26f9cf8c6dbe2f4231ffeab05678aaa85ba3e54d\u0026v=4",
+      "contributions": 4679,
+      "commits": 4021,
+      "prs": 310,
+      "company": "?????",
+      "organizations": []
+    },
+    {
+      "rank": 60,
       "name": "Daehyun Kim",
       "login": "Daehyun-Bigbread",
       "avatar_url": "https://avatars.githubusercontent.com/u/76685700?u=ce2b9598f0efa0348fa51702499ee194e9852520\u0026v=4",
-      "contributions": 3687,
-      "commits": 2647,
-      "prs": 483,
+      "contributions": 4641,
+      "commits": 3223,
+      "prs": 652,
       "company": "MegazoneSoft | @AUSG @BOAZ-bigdata",
       "organizations": [
         "jazzband",
@@ -975,75 +838,175 @@
       ]
     },
     {
-      "rank": 72,
-      "name": "PresentKim(김현재)",
-      "login": "PresentKim",
-      "avatar_url": "https://avatars.githubusercontent.com/u/13284800?u=c9c52979161573160b5189c627ef87c3ee87e710\u0026v=4",
-      "contributions": 3673,
-      "commits": 3525,
-      "prs": 140,
-      "company": "Interior Carpenter \u0026 Remodeling Contractor",
+      "rank": 61,
+      "name": "zereight",
+      "login": "zereight",
+      "avatar_url": "https://avatars.githubusercontent.com/u/42544600?u=a1b1bb9257f97e5087613ced32b72bd28be4ad48\u0026v=4",
+      "contributions": 4637,
+      "commits": 3045,
+      "prs": 1246,
+      "company": "@chattermproject2019",
       "organizations": [
-        "if-Team",
-        "organization",
-        "presentkim-pm",
-        "mcbe-dev"
+        "chattermproject2019"
       ]
+    },
+    {
+      "rank": 62,
+      "name": "Dongsu Jang",
+      "login": "iolo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/77693?v=4",
+      "contributions": 4626,
+      "commits": 4560,
+      "prs": 5,
+      "company": "SooSooTech Corp.",
+      "organizations": []
+    },
+    {
+      "rank": 63,
+      "name": "Sungyu Kang",
+      "login": "gronxb",
+      "avatar_url": "https://avatars.githubusercontent.com/u/41789633?u=547de9fdd818e277802f96a4b57ba3741f1d1e31\u0026v=4",
+      "contributions": 4625,
+      "commits": 2196,
+      "prs": 1748,
+      "company": "@toss",
+      "organizations": []
+    },
+    {
+      "rank": 64,
+      "name": "\u003chmmhmmhm/\u003e",
+      "login": "hmmhmmhm",
+      "avatar_url": "https://avatars.githubusercontent.com/u/38493722?u=3e2a963ca0773ac13d390447c7dd655410aea6fe\u0026v=4",
+      "contributions": 4584,
+      "commits": 3922,
+      "prs": 549,
+      "company": "@neosapience",
+      "organizations": [
+        "neosapience"
+      ]
+    },
+    {
+      "rank": 65,
+      "name": "Wooseong Kim",
+      "login": "innocarpe",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2222333?u=7ab7a3cdc314be11e176781914eac81f0e0f9f5a\u0026v=4",
+      "contributions": 4410,
+      "commits": 2482,
+      "prs": 1867,
+      "company": "@Yooii-Studios",
+      "organizations": [
+        "Yooii-Studios"
+      ]
+    },
+    {
+      "rank": 66,
+      "name": "Jun Kim",
+      "login": "jundot",
+      "avatar_url": "https://avatars.githubusercontent.com/u/64250138?u=e95cca863622c88961c53f9b3fffe2d5982c8a6f\u0026v=4",
+      "contributions": 4353,
+      "commits": 2973,
+      "prs": 320,
+      "company": "🤗 Hugging Face",
+      "organizations": [
+        "huggingface"
+      ]
+    },
+    {
+      "rank": 67,
+      "name": "Q00",
+      "login": "Q00",
+      "avatar_url": "https://avatars.githubusercontent.com/u/31264094?u=52ab710b6502dec7ed0093a031b71d10ae43143e\u0026v=4",
+      "contributions": 4301,
+      "commits": 2398,
+      "prs": 1067,
+      "company": "Stealth",
+      "organizations": [
+        "golangkorea",
+        "Flatgarden",
+        "no-de-lab",
+        "Glitch-Jar"
+      ]
+    },
+    {
+      "rank": 68,
+      "name": "MJ Studio",
+      "login": "mym0404",
+      "avatar_url": "https://avatars.githubusercontent.com/u/33388801?u=71e176d17ded023ce0d58576449cd40c8cad96ab\u0026v=4",
+      "contributions": 4228,
+      "commits": 3856,
+      "prs": 315,
+      "company": "@toss",
+      "organizations": [
+        "zizunz-android-master",
+        "Fundito",
+        "mj-studio-library",
+        "gist-friday-free",
+        "mj-studio-playground"
+      ]
+    },
+    {
+      "rank": 69,
+      "name": "JI HUN LEE",
+      "login": "easyhooon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/51016231?u=f0b900ff8568a21b8c37586d3eb8711b714323d9\u0026v=4",
+      "contributions": 4172,
+      "commits": 3130,
+      "prs": 719,
+      "company": "메디플러스솔루션",
+      "organizations": []
+    },
+    {
+      "rank": 70,
+      "name": "Jung Do Hyun",
+      "login": "serithemage",
+      "avatar_url": "https://avatars.githubusercontent.com/u/3435720?u=5f7fb126970ba194166177bdafb263064a98bfd2\u0026v=4",
+      "contributions": 4160,
+      "commits": 3560,
+      "prs": 224,
+      "company": "roboco.io",
+      "organizations": []
+    },
+    {
+      "rank": 71,
+      "name": "Lee Dogeon",
+      "login": "moreal",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26626194?u=a2562acc54f54efa2ba93200b57d38da8922718b\u0026v=4",
+      "contributions": 4157,
+      "commits": 3801,
+      "prs": 218,
+      "company": "-",
+      "organizations": []
+    },
+    {
+      "rank": 72,
+      "name": "Suchan An",
+      "login": "dobestan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4688315?u=003a3ff9e07cd8d0d5ac92770348ac218d8b3f17\u0026v=4",
+      "contributions": 4155,
+      "commits": 4096,
+      "prs": 59,
+      "company": "-",
+      "organizations": []
     },
     {
       "rank": 73,
-      "name": "Subin Kim",
-      "login": "sudosubin",
-      "avatar_url": "https://avatars.githubusercontent.com/u/32478597?u=ee461a171dc4fd05c6c0f65c9ef258324e0a6bac\u0026v=4",
-      "contributions": 3631,
-      "commits": 2815,
-      "prs": 595,
-      "company": "@NixOS",
-      "organizations": [
-        "NixOS",
-        "jazzband"
-      ]
+      "name": "Soowon Jung",
+      "login": "onjsdnjs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2585275?u=fb212e474b80d4613a11885427a54f4a037ec7d0\u0026v=4",
+      "contributions": 4019,
+      "commits": 4001,
+      "prs": 18,
+      "company": "developer",
+      "organizations": []
     },
     {
       "rank": 74,
-      "name": "Theo(TaeHwan)",
-      "login": "taehwandev",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2144231?u=c10fb5e21c90c1328fb053d8332fce5a20db7d88\u0026v=4",
-      "contributions": 3602,
-      "commits": 3371,
-      "prs": 215,
-      "company": "thdev",
-      "organizations": [
-        "DLUG",
-        "KeyFlow-me",
-        "getmoru"
-      ]
-    },
-    {
-      "rank": 75,
-      "name": "김지섭",
-      "login": "kimjisub",
-      "avatar_url": "https://avatars.githubusercontent.com/u/16677125?u=c57d1e03fcc76388d9045afe7af9d51dc668dd41\u0026v=4",
-      "contributions": 3599,
-      "commits": 2269,
-      "prs": 1306,
-      "company": "@alpaon",
-      "organizations": [
-        "sullivanproject",
-        "LUNA-coding",
-        "Dimigo-Life-Team",
-        "UniPad",
-        "eyevacs"
-      ]
-    },
-    {
-      "rank": 76,
       "name": "Byungjin Park (Claud)",
       "login": "posquit0",
       "avatar_url": "https://avatars.githubusercontent.com/u/1484002?u=1f7ee6a51940741ea893646599d3e4900d7c186a\u0026v=4",
-      "contributions": 3554,
-      "commits": 2250,
-      "prs": 1265,
+      "contributions": 3795,
+      "commits": 2342,
+      "prs": 1414,
       "company": "Somewhere",
       "organizations": [
         "swmaestro",
@@ -1054,59 +1017,83 @@
       ]
     },
     {
+      "rank": 75,
+      "name": "sijun-yang",
+      "login": "YangSiJun528",
+      "avatar_url": "https://avatars.githubusercontent.com/u/80192911?u=9e14e6efc5a34fbff92bd7e686f349aac773397d\u0026v=4",
+      "contributions": 3783,
+      "commits": 2976,
+      "prs": 331,
+      "company": "@ab180",
+      "organizations": [
+        "themoment-team"
+      ]
+    },
+    {
+      "rank": 76,
+      "name": "Subin Kim",
+      "login": "sudosubin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/32478597?u=ee461a171dc4fd05c6c0f65c9ef258324e0a6bac\u0026v=4",
+      "contributions": 3782,
+      "commits": 2903,
+      "prs": 646,
+      "company": "@NixOS",
+      "organizations": [
+        "NixOS",
+        "jazzband"
+      ]
+    },
+    {
       "rank": 77,
-      "name": "Global Young",
-      "login": "YoungHaKim7",
-      "avatar_url": "https://avatars.githubusercontent.com/u/67513038?u=225e0bee9812c05a8f8f9523f4a1307ed2e5efa2\u0026v=4",
-      "contributions": 3538,
-      "commits": 3470,
-      "prs": 0,
-      "company": "-",
-      "organizations": []
+      "name": "Minhyeok Park",
+      "login": "pmh-only",
+      "avatar_url": "https://avatars.githubusercontent.com/u/39158228?u=326fab28a66e217f4862f0b687e23edb08e2e5c0\u0026v=4",
+      "contributions": 3772,
+      "commits": 3652,
+      "prs": 34,
+      "company": "Samsung Electronics HQ. (Suwon)",
+      "organizations": [
+        "GBSWHS",
+        "KITRI-BoB10",
+        "cloudjam-foundation"
+      ]
     },
     {
       "rank": 78,
       "name": "Myeonggu Kim",
       "login": "KnifeLemon",
       "avatar_url": "https://avatars.githubusercontent.com/u/13937016?v=4",
-      "contributions": 3435,
-      "commits": 2412,
-      "prs": 518,
+      "contributions": 3657,
+      "commits": 2569,
+      "prs": 560,
       "company": "-",
       "organizations": []
     },
     {
       "rank": 79,
-      "name": "Wonsuk Choi",
-      "login": "sukvvon",
-      "avatar_url": "https://avatars.githubusercontent.com/u/66409882?u=a4976a0158498eab98450788acc842d9450ca09f\u0026v=4",
-      "contributions": 3352,
-      "commits": 1554,
-      "prs": 1680,
-      "company": "@TanStack",
+      "name": "김지섭",
+      "login": "kimjisub",
+      "avatar_url": "https://avatars.githubusercontent.com/u/16677125?u=c57d1e03fcc76388d9045afe7af9d51dc668dd41\u0026v=4",
+      "contributions": 3623,
+      "commits": 2280,
+      "prs": 1318,
+      "company": "@alpaon",
       "organizations": [
-        "TanStack"
+        "sullivanproject",
+        "LUNA-coding",
+        "Dimigo-Life-Team",
+        "UniPad",
+        "eyevacs"
       ]
     },
     {
       "rank": 80,
-      "name": "Sungyu Kang",
-      "login": "gronxb",
-      "avatar_url": "https://avatars.githubusercontent.com/u/41789633?u=547de9fdd818e277802f96a4b57ba3741f1d1e31\u0026v=4",
-      "contributions": 3323,
-      "commits": 1901,
-      "prs": 1197,
-      "company": "@toss",
-      "organizations": []
-    },
-    {
-      "rank": 81,
       "name": "Hyo",
       "login": "hyochan",
       "avatar_url": "https://avatars.githubusercontent.com/u/27461460?u=a46ea8e97772a53ce03e7eb45de28a02de92cbc9\u0026v=4",
-      "contributions": 3315,
-      "commits": 2152,
-      "prs": 824,
+      "contributions": 3564,
+      "commits": 2339,
+      "prs": 883,
       "company": "Hyo Dev",
       "organizations": [
         "crossplatformkorea",
@@ -1114,56 +1101,24 @@
       ]
     },
     {
+      "rank": 81,
+      "name": "Global Young",
+      "login": "YoungHaKim7",
+      "avatar_url": "https://avatars.githubusercontent.com/u/67513038?u=225e0bee9812c05a8f8f9523f4a1307ed2e5efa2\u0026v=4",
+      "contributions": 3532,
+      "commits": 3465,
+      "prs": 0,
+      "company": "-",
+      "organizations": []
+    },
+    {
       "rank": 82,
-      "name": "LunaStev",
-      "login": "LunaStev",
-      "avatar_url": "https://avatars.githubusercontent.com/u/96914208?u=b73638f16608eb04e37943a2516e54a6b3a0d3ce\u0026v=4",
-      "contributions": 3240,
-      "commits": 836,
-      "prs": 353,
-      "company": "@Gurm-Studios",
-      "organizations": [
-        "Gurm-Studios",
-        "colorex-library",
-        "wavefnd",
-        "waveinc-co"
-      ]
-    },
-    {
-      "rank": 83,
-      "name": "Taehoon Moon",
-      "login": "panarch",
-      "avatar_url": "https://avatars.githubusercontent.com/u/2025065?u=eb081d0bbe3f649ccf2b1e5ce0c90a7488c0b1cf\u0026v=4",
-      "contributions": 3231,
-      "commits": 1953,
-      "prs": 959,
-      "company": "GlueSQL",
-      "organizations": [
-        "gluesql"
-      ]
-    },
-    {
-      "rank": 84,
-      "name": "Hyeonwoo Jo",
-      "login": "dokdo2013",
-      "avatar_url": "https://avatars.githubusercontent.com/u/22076477?u=99c474e471d8b3a44bace48c4e3cd38ea0d90ab8\u0026v=4",
-      "contributions": 3230,
-      "commits": 2030,
-      "prs": 1181,
-      "company": "@Unithon-10th-team8",
-      "organizations": [
-        "Unithon-10th-team8",
-        "dylabs"
-      ]
-    },
-    {
-      "rank": 85,
       "name": "lemon-mint",
       "login": "lemon-mint",
       "avatar_url": "https://avatars.githubusercontent.com/u/55233766?u=2ad0e66e61e669f1e15311f2ca3245fb58975496\u0026v=4",
-      "contributions": 3169,
-      "commits": 2581,
-      "prs": 444,
+      "contributions": 3442,
+      "commits": 2799,
+      "prs": 473,
       "company": "@unsafe-risk",
       "organizations": [
         "unsafe-risk",
@@ -1173,23 +1128,54 @@
       ]
     },
     {
-      "rank": 86,
-      "name": "Sanghoon Han(Joseph)",
-      "login": "joshephan",
-      "avatar_url": "https://avatars.githubusercontent.com/u/4365470?u=222777ab4a58ca59a5dfba94a860d67f782822a5\u0026v=4",
-      "contributions": 3068,
-      "commits": 3042,
-      "prs": 10,
-      "company": "-",
-      "organizations": []
+      "rank": 83,
+      "name": "Wonsuk Choi",
+      "login": "sukvvon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/66409882?u=a4976a0158498eab98450788acc842d9450ca09f\u0026v=4",
+      "contributions": 3441,
+      "commits": 1594,
+      "prs": 1717,
+      "company": "@TanStack",
+      "organizations": [
+        "TanStack"
+      ]
     },
     {
-      "rank": 87,
+      "rank": 84,
+      "name": "Taehoon Moon",
+      "login": "panarch",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2025065?u=eb081d0bbe3f649ccf2b1e5ce0c90a7488c0b1cf\u0026v=4",
+      "contributions": 3365,
+      "commits": 2029,
+      "prs": 1014,
+      "company": "GlueSQL",
+      "organizations": [
+        "gluesql"
+      ]
+    },
+    {
+      "rank": 85,
+      "name": "LunaStev",
+      "login": "LunaStev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/96914208?u=b73638f16608eb04e37943a2516e54a6b3a0d3ce\u0026v=4",
+      "contributions": 3215,
+      "commits": 814,
+      "prs": 350,
+      "company": "@Gurm-Studios",
+      "organizations": [
+        "Gurm-Studios",
+        "colorex-library",
+        "wavefnd",
+        "waveinc-co"
+      ]
+    },
+    {
+      "rank": 86,
       "name": "Jinwoo Kim",
       "login": "pookjw",
       "avatar_url": "https://avatars.githubusercontent.com/u/11896738?u=cff6e37e04090a9bd3b6cd9a2a31fae23e2fa0d3\u0026v=4",
-      "contributions": 3068,
-      "commits": 2935,
+      "contributions": 3108,
+      "commits": 2974,
       "prs": 78,
       "company": "@kookmin-sw",
       "organizations": [
@@ -1198,14 +1184,25 @@
       ]
     },
     {
-      "rank": 88,
+      "rank": 87,
       "name": "Gihun Ham",
       "login": "progh2",
       "avatar_url": "https://avatars.githubusercontent.com/u/1307187?u=870a8039bddd5ee572cf31f5b25e63abdd33083c\u0026v=4",
-      "contributions": 3051,
-      "commits": 1381,
+      "contributions": 3058,
+      "commits": 1387,
       "prs": 463,
       "company": "Mirim Meister Highschool",
+      "organizations": []
+    },
+    {
+      "rank": 88,
+      "name": "akou",
+      "login": "hikariming",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23065064?u=e0a32a5fba388efaef11d21f2a7f1036417867e7\u0026v=4",
+      "contributions": 3027,
+      "commits": 2437,
+      "prs": 327,
+      "company": "Tsinghua University",
       "organizations": []
     },
     {
@@ -1213,8 +1210,8 @@
       "name": "ohyuchan",
       "login": "codwithyc",
       "avatar_url": "https://avatars.githubusercontent.com/u/214916581?u=008ef74c39f046ad687a2140d8d503ed1ce26159\u0026v=4",
-      "contributions": 3017,
-      "commits": 2467,
+      "contributions": 3023,
+      "commits": 2468,
       "prs": 345,
       "company": "(주) 마스터웨이",
       "organizations": [
@@ -1229,34 +1226,19 @@
       "name": "Seunggwan Song",
       "login": "devseunggwan",
       "avatar_url": "https://avatars.githubusercontent.com/u/60123681?u=da62a36127865067e54e1aee64bfe807505cc4d8\u0026v=4",
-      "contributions": 2995,
-      "commits": 998,
-      "prs": 1011,
+      "contributions": 3005,
+      "commits": 999,
+      "prs": 1018,
       "company": "@laplacetec",
       "organizations": []
     },
     {
       "rank": 91,
-      "name": "Kuesung Park",
-      "login": "guesung",
-      "avatar_url": "https://avatars.githubusercontent.com/u/62178788?u=c14538d44421775ccb404a47b3ee6b81faeea646\u0026v=4",
-      "contributions": 2977,
-      "commits": 2330,
-      "prs": 635,
-      "company": "@woowacourse-teams",
-      "organizations": [
-        "woowacourse-teams",
-        "gloddy-dev",
-        "Levains-house"
-      ]
-    },
-    {
-      "rank": 92,
       "name": "Outsider",
       "login": "outsideris",
       "avatar_url": "https://avatars.githubusercontent.com/u/390146?u=ed95ab179e6a4dbc4a5f197b91be42d47343393a\u0026v=4",
-      "contributions": 2960,
-      "commits": 2943,
+      "contributions": 2980,
+      "commits": 2963,
       "prs": 2,
       "company": "@summernote",
       "organizations": [
@@ -1266,14 +1248,29 @@
       ]
     },
     {
+      "rank": 92,
+      "name": "Kuesung Park",
+      "login": "guesung",
+      "avatar_url": "https://avatars.githubusercontent.com/u/62178788?u=c14538d44421775ccb404a47b3ee6b81faeea646\u0026v=4",
+      "contributions": 2947,
+      "commits": 2294,
+      "prs": 642,
+      "company": "@woowacourse-teams",
+      "organizations": [
+        "woowacourse-teams",
+        "gloddy-dev",
+        "Levains-house"
+      ]
+    },
+    {
       "rank": 93,
-      "name": "akou",
-      "login": "hikariming",
-      "avatar_url": "https://avatars.githubusercontent.com/u/23065064?u=e0a32a5fba388efaef11d21f2a7f1036417867e7\u0026v=4",
-      "contributions": 2958,
-      "commits": 2392,
-      "prs": 318,
-      "company": "Tsinghua University",
+      "name": "Minho Hwang",
+      "login": "revfactory",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2889542?u=33b051f028dbe6fd0cd62f25fbb28e8de475cfe3\u0026v=4",
+      "contributions": 2930,
+      "commits": 1897,
+      "prs": 927,
+      "company": "@kakao",
       "organizations": []
     },
     {
@@ -1281,42 +1278,69 @@
       "name": "Johnson Lee",
       "login": "johnsonlee",
       "avatar_url": "https://avatars.githubusercontent.com/u/2344882?v=4",
-      "contributions": 2889,
-      "commits": 1945,
-      "prs": 686,
+      "contributions": 2923,
+      "commits": 1963,
+      "prs": 701,
       "company": "Coupang",
       "organizations": []
     },
     {
       "rank": 95,
-      "name": "JongHak Seo",
-      "login": "Jonghakseo",
-      "avatar_url": "https://avatars.githubusercontent.com/u/53500778?u=82aa128ba88e4a3b3373aeab6c2ebaff2da33c6c\u0026v=4",
-      "contributions": 2849,
-      "commits": 2832,
-      "prs": 6,
-      "company": "Creatrip",
+      "name": "Sanghoon Han(Joseph)",
+      "login": "joshephan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4365470?u=222777ab4a58ca59a5dfba94a860d67f782822a5\u0026v=4",
+      "contributions": 2905,
+      "commits": 2879,
+      "prs": 10,
+      "company": "-",
       "organizations": []
     },
     {
       "rank": 96,
+      "name": "Minseok CHOI",
+      "login": "PurpleCHOIms",
+      "avatar_url": "https://avatars.githubusercontent.com/u/31537001?u=afdc9c0a70ad053502868e4a19b8666c1753e62f\u0026v=4",
+      "contributions": 2875,
+      "commits": 1656,
+      "prs": 1047,
+      "company": "@BitterSecurity",
+      "organizations": [
+        "BitterSecurity"
+      ]
+    },
+    {
+      "rank": 97,
       "name": "Hoon Jo",
       "login": "sysnet4admin",
       "avatar_url": "https://avatars.githubusercontent.com/u/29163931?u=b920eb1bbc87d6ef37398735e2decfad3f6453b4\u0026v=4",
-      "contributions": 2735,
-      "commits": 2649,
-      "prs": 26,
+      "contributions": 2830,
+      "commits": 2729,
+      "prs": 38,
       "company": "KubernetesLab",
       "organizations": []
     },
     {
-      "rank": 97,
+      "rank": 98,
+      "name": "ChangSik Yoon",
+      "login": "CaesiumY",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35517199?u=5437c45b0fd74b67eb754bd71eb62b688aecba23\u0026v=4",
+      "contributions": 2791,
+      "commits": 1521,
+      "prs": 762,
+      "company": "@JBNU-LIKELION-INTRO-PROJ",
+      "organizations": [
+        "JBNU-LIKELION-INTRO-PROJ",
+        "CS50-with-CSGO"
+      ]
+    },
+    {
+      "rank": 99,
       "name": "Sungcheol Kim",
       "login": "skyfe79",
       "avatar_url": "https://avatars.githubusercontent.com/u/309935?u=370addd2c5d7b2bd4ab3017abd703b446963da85\u0026v=4",
-      "contributions": 2622,
-      "commits": 2120,
-      "prs": 489,
+      "contributions": 2715,
+      "commits": 2200,
+      "prs": 502,
       "company": "Burt.K",
       "organizations": [
         "ReactComponentKit",
@@ -1327,84 +1351,60 @@
       ]
     },
     {
-      "rank": 98,
-      "name": "Minseok CHOI",
-      "login": "PurpleCHOIms",
-      "avatar_url": "https://avatars.githubusercontent.com/u/31537001?u=afdc9c0a70ad053502868e4a19b8666c1753e62f\u0026v=4",
-      "contributions": 2600,
-      "commits": 1532,
-      "prs": 919,
-      "company": "@BitterSecurity",
-      "organizations": [
-        "BitterSecurity"
-      ]
-    },
-    {
-      "rank": 99,
-      "name": "Dowon",
-      "login": "Bing-su",
-      "avatar_url": "https://avatars.githubusercontent.com/u/37621276?u=d0934fbdff2a39ee0a9ab7c5816a83073d44544d\u0026v=4",
-      "contributions": 2571,
-      "commits": 2390,
-      "prs": 81,
-      "company": "-",
-      "organizations": []
-    },
-    {
       "rank": 100,
-      "name": "yujonglee",
-      "login": "yujonglee",
-      "avatar_url": "https://avatars.githubusercontent.com/u/61503739?u=14ad52ec82d323e4b0dd4d28834134b4940b83cc\u0026v=4",
-      "contributions": 2530,
-      "commits": 2137,
-      "prs": 284,
-      "company": "@prisma-korea",
+      "name": "Marshall Ku / 구영표",
+      "login": "marshallku",
+      "avatar_url": "https://avatars.githubusercontent.com/u/33550065?u=3111f489e341eb7cd8b86a60b7b76b63c7e38f29\u0026v=4",
+      "contributions": 2647,
+      "commits": 2559,
+      "prs": 39,
+      "company": "@toss",
       "organizations": [
-        "prisma-korea",
-        "svelte-seoul"
+        "KDT1-FE",
+        "bbodeuk"
       ]
     }
   ],
   "organizations": [
     {
       "rank": 1,
-      "name": "kookmin-sw",
+      "name": "toss",
       "members": 3,
       "impact": "Normal"
     },
     {
       "rank": 2,
-      "name": "aheui",
-      "members": 3,
-      "impact": "Normal"
-    },
-    {
-      "rank": 3,
       "name": "summernote",
       "members": 3,
       "impact": "Normal"
     },
     {
+      "rank": 3,
+      "name": "aheui",
+      "members": 3,
+      "impact": "Normal"
+    },
+    {
       "rank": 4,
-      "name": "langdev",
-      "members": 2,
+      "name": "kookmin-sw",
+      "members": 3,
       "impact": "Normal"
     },
     {
       "rank": 5,
-      "name": "toss",
+      "name": "swmaestro",
       "members": 2,
       "impact": "Normal"
     },
     {
       "rank": 6,
-      "name": "team-haribo",
+      "name": "langdev",
       "members": 2,
       "impact": "Normal"
     },
     {
       "rank": 7,
-      "name": "golangkorea",
+      "name": "themoment-team",
       "members": 2,
       "impact": "Normal"
     },
@@ -1416,307 +1416,307 @@
     },
     {
       "rank": 9,
-      "name": "epicgames",
-      "members": 2,
-      "impact": "Normal"
-    },
-    {
-      "rank": 10,
-      "name": "swmaestro",
-      "members": 2,
-      "impact": "Normal"
-    },
-    {
-      "rank": 11,
-      "name": "themoment-team",
-      "members": 2,
-      "impact": "Normal"
-    },
-    {
-      "rank": 12,
       "name": "jazzband",
       "members": 2,
       "impact": "Normal"
     },
     {
+      "rank": 10,
+      "name": "golangkorea",
+      "members": 2,
+      "impact": "Normal"
+    },
+    {
+      "rank": 11,
+      "name": "team-haribo",
+      "members": 2,
+      "impact": "Normal"
+    },
+    {
+      "rank": 12,
+      "name": "epicgames",
+      "members": 2,
+      "impact": "Normal"
+    },
+    {
       "rank": 13,
-      "name": "gureum",
+      "name": "dimigo-din",
       "members": 1,
       "impact": "Normal"
     },
     {
       "rank": 14,
-      "name": "addit-app",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 15,
-      "name": "nodejs",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 16,
-      "name": "gajaedev",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 17,
-      "name": "gapple-t",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 18,
-      "name": "no-de-lab",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 19,
-      "name": "ausg",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 20,
-      "name": "presentkim-pm",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 21,
-      "name": "dimigo-life-team",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 22,
-      "name": "laplacetec",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 23,
-      "name": "rubykr",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 24,
-      "name": "gist-friday-free",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 25,
-      "name": "mcbe-dev",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 26,
-      "name": "alpaon",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 27,
-      "name": "prisma-korea",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 28,
-      "name": "coai-team",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 29,
-      "name": "devroom-org",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 30,
-      "name": "waveinc-co",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 31,
-      "name": "my-android-lab",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 32,
-      "name": "sisyphuslabs",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 33,
-      "name": "swc-project",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 34,
-      "name": "lazystance",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 35,
-      "name": "levains-house",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 36,
-      "name": "zzunilabs",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 37,
-      "name": "caineers",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 38,
-      "name": "hanium-realtimescouter",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 39,
-      "name": "0xinevitable",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 40,
-      "name": "neosapience",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 41,
-      "name": "owasp-noir",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 42,
-      "name": "hancomac",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 43,
       "name": "vlab-kaist",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 44,
-      "name": "fontmoa",
+      "rank": 15,
+      "name": "nixos",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 45,
-      "name": "reactorkit",
+      "rank": 16,
+      "name": "sprintseoul",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 46,
-      "name": "bssm-oss",
+      "rank": 17,
+      "name": "rustpython",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 47,
-      "name": "mj-studio-library",
+      "rank": 18,
+      "name": "opspresso",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 48,
-      "name": "gbswhs",
+      "rank": 19,
+      "name": "dlinklang",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 49,
-      "name": "databricks",
+      "rank": 20,
+      "name": "conda-forge",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 50,
-      "name": "cataclysmbn",
+      "rank": 21,
+      "name": "presentkim-pm",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 51,
-      "name": "dataitgirls3",
+      "rank": 22,
+      "name": "ausg",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 52,
-      "name": "42dot",
+      "rank": 23,
+      "name": "42cursus-youkim",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 53,
-      "name": "hufs-pnp",
+      "rank": 24,
+      "name": "ltbl",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 54,
-      "name": "if-team",
+      "rank": 25,
+      "name": "impact-signiel",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 55,
-      "name": "wavefnd",
+      "rank": 26,
+      "name": "mcbe-dev",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 56,
-      "name": "dylabs",
+      "rank": 27,
+      "name": "glitch-jar",
       "members": 1,
       "impact": "Normal"
     },
     {
-      "rank": 57,
+      "rank": 28,
+      "name": "devroom-org",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 29,
+      "name": "keyflow-me",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 30,
+      "name": "getmoru",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 31,
+      "name": "flatgarden",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 32,
+      "name": "hashicorp-krug",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 33,
+      "name": "code-for-korea",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 34,
+      "name": "zizunz-android-master",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 35,
+      "name": "hyodotdev",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 36,
+      "name": "tanstack",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 37,
+      "name": "waveinc-co",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 38,
+      "name": "zkopru-network",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 39,
+      "name": "dlug",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 40,
+      "name": "boaz-bigdata",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 41,
       "name": "crossplatformkorea",
       "members": 1,
       "impact": "Normal"
     },
     {
+      "rank": 42,
+      "name": "unsafe-risk",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 43,
+      "name": "gosuda",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 44,
+      "name": "nups-nasa",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 45,
+      "name": "open330",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 46,
+      "name": "innoascend",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 47,
+      "name": "naver",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 48,
+      "name": "my-swift-lab",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 49,
+      "name": "addit-app",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 50,
+      "name": "lazystance",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 51,
+      "name": "zzunilabs",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 52,
+      "name": "gluesql",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 53,
+      "name": "reactcomponentkit",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 54,
+      "name": "jungvengers",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 55,
+      "name": "gureum",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 56,
+      "name": "swiftkorea",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 57,
+      "name": "reactorkit",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
       "rank": 58,
-      "name": "fundito",
+      "name": "team-washer",
       "members": 1,
       "impact": "Normal"
     },
     {
       "rank": 59,
-      "name": "cloudjam-foundation",
+      "name": "odyssey-bssm",
       "members": 1,
       "impact": "Normal"
     },
@@ -1728,241 +1728,241 @@
     },
     {
       "rank": 61,
-      "name": "reactcomponentkit",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 62,
-      "name": "my-swift-lab",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 63,
-      "name": "kemalcr",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 64,
       "name": "gdsc-kaist",
       "members": 1,
       "impact": "Normal"
     },
     {
+      "rank": 62,
+      "name": "sass",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 63,
+      "name": "nodejs",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 64,
+      "name": "chann",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
       "rank": 65,
-      "name": "apache",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 66,
-      "name": "snrs",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 67,
-      "name": "openswiftuiproject",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 68,
-      "name": "gloddy-dev",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 69,
-      "name": "bittersecurity",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 70,
-      "name": "nups-nasa",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 71,
-      "name": "fedify-dev",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 72,
-      "name": "hackers-pub",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 73,
-      "name": "nvidiagameworks",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 74,
-      "name": "handmadehero",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 75,
-      "name": "bamdoliro",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 76,
-      "name": "chattermproject2019",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 77,
-      "name": "dudykr",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 78,
-      "name": "zizunz-android-master",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 79,
-      "name": "kitri-bob10",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 80,
-      "name": "yule-studio",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 81,
-      "name": "memento7",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 82,
-      "name": "algo-know-yeah",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 83,
-      "name": "dal-lab",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 84,
-      "name": "poapper",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 85,
-      "name": "likelion-kookmin",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 86,
-      "name": "8g4b",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 87,
-      "name": "boaz-bigdata",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 88,
-      "name": "tanstack",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 89,
-      "name": "gurm-studios",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 90,
-      "name": "svelte-seoul",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 91,
-      "name": "flutter-korea",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 92,
-      "name": "nirum-lang",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 93,
-      "name": "ko-kore",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 94,
-      "name": "xchataqua",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 95,
-      "name": "organization",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 96,
-      "name": "ggui-ai",
-      "members": 1,
-      "impact": "Normal"
-    },
-    {
-      "rank": 97,
       "name": "kmu-shinkeonkim",
       "members": 1,
       "impact": "Normal"
     },
     {
+      "rank": 66,
+      "name": "crosspop",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 67,
+      "name": "dataitgirls3",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 68,
+      "name": "unipad",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 69,
+      "name": "school-of-company",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 70,
+      "name": "geubsiklang",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 71,
+      "name": "apache",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 72,
+      "name": "nirum-lang",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 73,
+      "name": "rust-kr",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 74,
+      "name": "bamdoliro",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 75,
+      "name": "databricks",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 76,
+      "name": "dal-lab",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 77,
+      "name": "alpaon",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 78,
+      "name": "github-stars",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 79,
+      "name": "fastcampus-flutter",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 80,
+      "name": "hufs-pnp",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 81,
+      "name": "neosapience",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 82,
+      "name": "mj-studio-library",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 83,
+      "name": "peulda-official",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 84,
+      "name": "coai-team",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 85,
+      "name": "yooii-studios",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 86,
+      "name": "no-de-lab",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 87,
+      "name": "yule-studio",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 88,
+      "name": "hyu-icewall",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 89,
+      "name": "team-incube",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 90,
+      "name": "gajaedev",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 91,
+      "name": "bread-dispenser",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 92,
+      "name": "likelion-kookmin",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 93,
+      "name": "god-of-coding-com",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 94,
+      "name": "ab180",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 95,
+      "name": "sullivanproject",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 96,
+      "name": "rxswiftcommunity",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
+      "rank": 97,
+      "name": "spark-korea",
+      "members": 1,
+      "impact": "Normal"
+    },
+    {
       "rank": 98,
-      "name": "jusicool-ver-2-0",
+      "name": "nvidiagameworks",
       "members": 1,
       "impact": "Normal"
     },
     {
       "rank": 99,
-      "name": "42cursus-youkim",
+      "name": "whew-ai-inc",
       "members": 1,
       "impact": "Normal"
     },
     {
       "rank": 100,
-      "name": "geubsiklang",
+      "name": "bssm-oss",
       "members": 1,
       "impact": "Normal"
     }
